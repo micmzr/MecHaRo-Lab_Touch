@@ -1,12 +1,14 @@
-#include <ros/ros.h>
-#include <geometry_msgs/PoseStamped.h>
-#include <geometry_msgs/Wrench.h>
-#include <geometry_msgs/WrenchStamped.h>
-#include <urdf/model.h>
-#include <sensor_msgs/JointState.h>
+#include <rclcpp/rclcpp.hpp>
+#include <chrono>
+
+#include "geometry_msgs/msg/pose_stamped.hpp"
+#include "geometry_msgs/msg/wrench.hpp"
+#include "geometry_msgs/msg/wrench_stamped.hpp"
+#include "sensor_msgs/msg/joint_state.hpp"
 
 #include <string.h>
 #include <stdio.h>
+#define _USE_MATH_DEFINES
 #include <math.h>
 #include <assert.h>
 #include <sstream>
@@ -18,16 +20,18 @@
 #include <HDU/hduMatrix.h>
 #include <HDU/hduQuaternion.h>
 #define BT_EULER_DEFAULT_ZYX
-#include <bullet/LinearMath/btMatrix3x3.h>
+// #include <bullet/LinearMath/btMatrix3x3.h>
 
-#include "omni_msgs/OmniButtonEvent.h"
-#include "omni_msgs/OmniFeedback.h"
-#include "omni_msgs/OmniState.h"
-#include <pthread.h>
+#include "omni_msgs/msg/omni_button_event.hpp"
+#include "omni_msgs/msg/omni_feedback.hpp"
+#include "omni_msgs/msg/omni_state.hpp"
+
+#include <thread>
 
 float prev_time;
 int calibrationStyle;
-
+#define DEVICE_NAME "Default PHANTOM"
+// #define DEVICE_NAME "R"
 struct OmniState {
   hduVector3Dd position;  //3x1 vector of position
   hduVector3Dd velocity;  //3x1 vector of velocity
@@ -51,54 +55,151 @@ struct OmniState {
   double units_ratio;
 };
 
-class PhantomROS {
+class PhantomROS : public rclcpp::Node {
 
 public:
-  ros::NodeHandle n;
-  ros::Publisher state_publisher;
-  ros::Publisher pose_publisher;
-  ros::Publisher button_publisher;
-  ros::Publisher joint_publisher;
-  ros::Subscriber haptic_sub;
+  rclcpp::Publisher<omni_msgs::msg::OmniState>::SharedPtr state_publisher;
+  rclcpp::Publisher<geometry_msgs::msg::PoseStamped>::SharedPtr pose_publisher;
+  rclcpp::Publisher<omni_msgs::msg::OmniButtonEvent>::SharedPtr button_publisher;
+  rclcpp::Publisher<sensor_msgs::msg::JointState>::SharedPtr joint_pub;
+  rclcpp::Subscription<omni_msgs::msg::OmniFeedback>::SharedPtr haptic_sub;
   std::string omni_name, ref_frame, units;
 
   OmniState *state;
 
-  void init(OmniState *s) {
-    ros::param::param(std::string("~omni_name"), omni_name, std::string("phantom"));
-    ros::param::param(std::string("~reference_frame"), ref_frame, std::string("/map"));
-    ros::param::param(std::string("~units"), units, std::string("mm"));
+  rclcpp::QoS qos = rclcpp::QoS(rclcpp::KeepLast(10));
+
+  PhantomROS() : Node("omni_state")
+  {
+    this->declare_parameter("omni_name",rclcpp::PARAMETER_STRING);
+    this->get_parameter_or<std::string>("omni_name", omni_name, "phantom");
+    this->declare_parameter("reference_frame",rclcpp::PARAMETER_STRING);
+    this->get_parameter_or<std::string>("reference_frame", ref_frame, "/map");
+    this->declare_parameter("units",rclcpp::PARAMETER_STRING);
+    this->get_parameter_or<std::string>("units", units, "mm");
 
     //Publish button state on NAME/button
     std::ostringstream stream1;
     stream1 << omni_name << "/button";
     std::string button_topic = std::string(stream1.str());
-    button_publisher = n.advertise<omni_msgs::OmniButtonEvent>(button_topic.c_str(), 100);
+    button_publisher = this->create_publisher<omni_msgs::msg::OmniButtonEvent>(button_topic.c_str(), qos);
 
     //Publish on NAME/state
     std::ostringstream stream2;
     stream2 << omni_name << "/state";
     std::string state_topic_name = std::string(stream2.str());
-    state_publisher = n.advertise<omni_msgs::OmniState>(state_topic_name.c_str(), 1);
+    state_publisher = this->create_publisher<omni_msgs::msg::OmniState>(state_topic_name.c_str(), qos);
 
     //Subscribe to NAME/force_feedback
     std::ostringstream stream3;
     stream3 << omni_name << "/force_feedback";
     std::string force_feedback_topic = std::string(stream3.str());
-    haptic_sub = n.subscribe(force_feedback_topic.c_str(), 1, &PhantomROS::force_callback, this);
+    haptic_sub = this->create_subscription<omni_msgs::msg::OmniFeedback>(
+      force_feedback_topic.c_str(), qos, std::bind(&PhantomROS::force_callback, this, std::placeholders::_1));
 
     //Publish on NAME/pose
     std::ostringstream stream4;
     stream4 << omni_name << "/pose";
     std::string pose_topic_name = std::string(stream4.str());
-    pose_publisher = n.advertise<geometry_msgs::PoseStamped>(pose_topic_name.c_str(), 1);
+    pose_publisher = this->create_publisher<geometry_msgs::msg::PoseStamped>(pose_topic_name.c_str(), qos);
 
     //Publish on NAME/joint_states
     std::ostringstream stream5;
     stream5 << omni_name << "/joint_states";
     std::string joint_topic_name = std::string(stream5.str());
-    joint_publisher = n.advertise<sensor_msgs::JointState>(joint_topic_name.c_str(), 1);
+    joint_pub = this->create_publisher<sensor_msgs::msg::JointState>(joint_topic_name.c_str(), qos);
+  }
 
+  //  *******************************************************************************
+  //  ROS node callback.
+  //  *******************************************************************************
+  void force_callback(const omni_msgs::msg::OmniFeedback::SharedPtr omnifeed) const {
+    ////////////////////Some people might not like this extra damping, but it
+    ////////////////////helps to stabilize the overall force feedback. It isn't
+    ////////////////////like we are getting direct impedance matching from the
+    ////////////////////omni anyway
+    state->force[0] = omnifeed->force.x - 0.001 * state->velocity[0];
+    state->force[1] = omnifeed->force.y - 0.001 * state->velocity[1];
+    state->force[2] = omnifeed->force.z - 0.001 * state->velocity[2];
+
+    state->lock_pos[0] = omnifeed->position.x;
+    state->lock_pos[1] = omnifeed->position.y;
+    state->lock_pos[2] = omnifeed->position.z;
+  }
+
+  void publish_omni_state() {
+    // Build the state msg
+    omni_msgs::msg::OmniState state_msg;
+    // Locked
+    state_msg.locked = state->lock;
+    state_msg.close_gripper = state->close_gripper;
+    // Position
+    state_msg.pose.position.x = state->position[0];
+    state_msg.pose.position.y = state->position[1];
+    state_msg.pose.position.z = state->position[2];
+    // Orientation
+    state_msg.pose.orientation.x = state->rot.v()[0];
+    state_msg.pose.orientation.y = state->rot.v()[1];
+    state_msg.pose.orientation.z = state->rot.v()[2];
+    state_msg.pose.orientation.w = state->rot.s();
+    // Velocity
+    state_msg.velocity.x = state->velocity[0];
+    state_msg.velocity.y = state->velocity[1];
+    state_msg.velocity.z = state->velocity[2];
+    // TODO: Append Current to the state msg
+    state_msg.header.stamp = this->get_clock()->now();
+    state_publisher->publish(state_msg);
+
+    // Publish the JointState msg
+    sensor_msgs::msg::JointState joint_state;
+    joint_state.header.stamp = this->get_clock()->now();
+    joint_state.name.resize(6);
+    joint_state.position.resize(6);
+    joint_state.name[0] = "waist";
+    joint_state.position[0] = -state->thetas[1];
+    joint_state.name[1] = "shoulder";
+    joint_state.position[1] = state->thetas[2];
+    joint_state.name[2] = "elbow";
+    joint_state.position[2] = state->thetas[3];
+    joint_state.name[3] = "yaw";
+    joint_state.position[3] = -state->thetas[4] + M_PI;
+    joint_state.name[4] = "pitch";
+    joint_state.position[4] = -state->thetas[5] - 3*M_PI/4;
+    joint_state.name[5] = "roll";
+    joint_state.position[5] = state->thetas[6] - M_PI;
+    joint_pub->publish(joint_state);
+
+    // Build the pose msg
+    geometry_msgs::msg::PoseStamped pose_msg;
+    pose_msg.header = state_msg.header;
+    pose_msg.header.frame_id = ref_frame;
+    pose_msg.pose = state_msg.pose;
+    pose_msg.pose.position.x /= 1000.0;
+    pose_msg.pose.position.y /= 1000.0;
+    pose_msg.pose.position.z /= 1000.0;
+    pose_publisher->publish(pose_msg);
+
+    if ((state->buttons[0] != state->buttons_prev[0])
+        || (state->buttons[1] != state->buttons_prev[1]))
+    {
+      if (state->buttons[0] == 1) {
+        state->close_gripper = !(state->close_gripper);
+      }
+      if (state->buttons[1] == 1) {
+        state->lock = !(state->lock);
+      }
+      omni_msgs::msg::OmniButtonEvent button_event;
+      button_event.grey_button = state->buttons[0];
+      button_event.white_button = state->buttons[1];
+      state->buttons_prev[0] = state->buttons[0];
+      state->buttons_prev[1] = state->buttons[1];
+      button_publisher->publish(button_event);
+    }
+  }
+
+  void init(OmniState *s) 
+  {
+    auto logger = rclcpp::get_logger("omni_state_init");
     state = s;
     state->buttons[0] = 0;
     state->buttons[1] = 0;
@@ -128,105 +229,20 @@ public:
     else
     {
       state->units_ratio = 1.0;
-      ROS_WARN("Unknown units [%s] unsing [mm]", units.c_str());
+      RCLCPP_WARN(logger,"Unknown units [%s] unsing [mm]", units.c_str());
       units = "mm";
     }
-    ROS_INFO("PHaNTOM position given in [%s], ratio [%.1f]", units.c_str(), state->units_ratio);
-  }
+    RCLCPP_INFO(logger,"PHaNTOM position given in [%s], ratio [%.1f]", units.c_str(), state->units_ratio);
 
-  /*******************************************************************************
-   ROS node callback.
-   *******************************************************************************/
-  void force_callback(const omni_msgs::OmniFeedbackConstPtr& omnifeed) {
-    ////////////////////Some people might not like this extra damping, but it
-    ////////////////////helps to stabilize the overall force feedback. It isn't
-    ////////////////////like we are getting direct impedance matching from the
-    ////////////////////omni anyway
-    state->force[0] = omnifeed->force.x - 0.001 * state->velocity[0];
-    state->force[1] = omnifeed->force.y - 0.001 * state->velocity[1];
-    state->force[2] = omnifeed->force.z - 0.001 * state->velocity[2];
-
-    state->lock_pos[0] = omnifeed->position.x;
-    state->lock_pos[1] = omnifeed->position.y;
-    state->lock_pos[2] = omnifeed->position.z;
-  }
-
-  void publish_omni_state() {
-    // Build the state msg
-    omni_msgs::OmniState state_msg;
-    // Locked
-    state_msg.locked = state->lock;
-    state_msg.close_gripper = state->close_gripper;
-    // Position
-    state_msg.pose.position.x = state->position[0];
-    state_msg.pose.position.y = state->position[1];
-    state_msg.pose.position.z = state->position[2];
-    // Orientation
-    state_msg.pose.orientation.x = state->rot.v()[0];
-    state_msg.pose.orientation.y = state->rot.v()[1];
-    state_msg.pose.orientation.z = state->rot.v()[2];
-    state_msg.pose.orientation.w = state->rot.s();
-    // Velocity
-    state_msg.velocity.x = state->velocity[0];
-    state_msg.velocity.y = state->velocity[1];
-    state_msg.velocity.z = state->velocity[2];
-    // TODO: Append Current to the state msg
-    state_msg.header.stamp = ros::Time::now();
-    state_publisher.publish(state_msg);
-
-    // Publish the JointState msg
-    sensor_msgs::JointState joint_state;
-    joint_state.header.stamp = ros::Time::now();
-    joint_state.name.resize(6);
-    joint_state.position.resize(6);
-    joint_state.name[0] = "waist";
-    joint_state.position[0] = -state->thetas[1];
-    joint_state.name[1] = "shoulder";
-    joint_state.position[1] = state->thetas[2];
-    joint_state.name[2] = "elbow";
-    joint_state.position[2] = state->thetas[3];
-    joint_state.name[3] = "yaw";
-    joint_state.position[3] = -state->thetas[4] + M_PI;
-    joint_state.name[4] = "pitch";
-    joint_state.position[4] = -state->thetas[5] - 3*M_PI/4;
-    joint_state.name[5] = "roll";
-    joint_state.position[5] = -state->thetas[6] - M_PI;
-    joint_publisher.publish(joint_state);
-
-    // Build the pose msg
-    geometry_msgs::PoseStamped pose_msg;
-    pose_msg.header = state_msg.header;
-    pose_msg.header.frame_id = ref_frame;
-    pose_msg.pose = state_msg.pose;
-    pose_msg.pose.position.x /= 1000.0;
-    pose_msg.pose.position.y /= 1000.0;
-    pose_msg.pose.position.z /= 1000.0;
-    pose_publisher.publish(pose_msg);
-
-    if ((state->buttons[0] != state->buttons_prev[0])
-        or (state->buttons[1] != state->buttons_prev[1]))
-    {
-      if (state->buttons[0] == 1) {
-        state->close_gripper = !(state->close_gripper);
-      }
-      if (state->buttons[1] == 1) {
-        state->lock = !(state->lock);
-      }
-      omni_msgs::OmniButtonEvent button_event;
-      button_event.grey_button = state->buttons[0];
-      button_event.white_button = state->buttons[1];
-      state->buttons_prev[0] = state->buttons[0];
-      state->buttons_prev[1] = state->buttons[1];
-      button_publisher.publish(button_event);
-    }
   }
 };
 
 HDCallbackCode HDCALLBACK omni_state_callback(void *pUserData)
 {
+  auto logger = rclcpp::get_logger("omni_state_cb");
   OmniState *omni_state = static_cast<OmniState *>(pUserData);
   if (hdCheckCalibration() == HD_CALIBRATION_NEEDS_UPDATE) {
-    ROS_DEBUG("Updating calibration...");
+    RCLCPP_DEBUG(logger,"Updating calibration...");
       hdUpdateCalibration(calibrationStyle);
     }
   hdBeginFrame(hdGetCurrentDevice());
@@ -293,69 +309,73 @@ HDCallbackCode HDCALLBACK omni_state_callback(void *pUserData)
       return HD_CALLBACK_DONE;
   }
 
-  float t[7] = { 0., omni_state->joints[0], omni_state->joints[1],
-      omni_state->joints[2] - omni_state->joints[1], gimbal_angles[0],
-      gimbal_angles[1], gimbal_angles[2] };
+  float t[7] = { 0., (float) omni_state->joints[0], (float) omni_state->joints[1],
+      (float) (omni_state->joints[2] - omni_state->joints[1]), (float) gimbal_angles[0],
+      (float) gimbal_angles[1], (float) gimbal_angles[2] };
   for (int i = 0; i < 7; i++)
     omni_state->thetas[i] = t[i];
   return HD_CALLBACK_CONTINUE;
 }
 
-/*******************************************************************************
- Automatic Calibration of Phantom Device - No character inputs
- *******************************************************************************/
+// *******************************************************************************
+//  Automatic Calibration of Phantom Device - No character inputs
+//  ******************************************************************************
 void HHD_Auto_Calibration() {
   int supportedCalibrationStyles;
   HDErrorInfo error;
 
+  auto logger = rclcpp::get_logger("omni_calibration");
+
   hdGetIntegerv(HD_CALIBRATION_STYLE, &supportedCalibrationStyles);
   if (supportedCalibrationStyles & HD_CALIBRATION_ENCODER_RESET) {
     calibrationStyle = HD_CALIBRATION_ENCODER_RESET;
-    ROS_INFO("HD_CALIBRATION_ENCODER_RESET..");
+    RCLCPP_INFO(logger,"HD_CALIBRATION_ENCODER_RESET..");
   }
   if (supportedCalibrationStyles & HD_CALIBRATION_INKWELL) {
     calibrationStyle = HD_CALIBRATION_INKWELL;
-    ROS_INFO("HD_CALIBRATION_INKWELL..");
+    RCLCPP_INFO(logger,"HD_CALIBRATION_INKWELL..");
   }
   if (supportedCalibrationStyles & HD_CALIBRATION_AUTO) {
     calibrationStyle = HD_CALIBRATION_AUTO;
-    ROS_INFO("HD_CALIBRATION_AUTO..");
+    RCLCPP_INFO(logger,"HD_CALIBRATION_AUTO..");
   }
   if (calibrationStyle == HD_CALIBRATION_ENCODER_RESET) {
     do {
       hdUpdateCalibration(calibrationStyle);
-      ROS_INFO("Calibrating.. (put stylus in well)");
+      RCLCPP_INFO(logger,"Calibrating.. (put stylus in well)");
       if (HD_DEVICE_ERROR(error = hdGetError())) {
         hduPrintError(stderr, &error, "Reset encoders reset failed.");
         break;
       }
     } while (hdCheckCalibration() != HD_CALIBRATION_OK);
-    ROS_INFO("Calibration complete.");
+    RCLCPP_INFO(logger,"Calibration complete.");
   }
   while(hdCheckCalibration() != HD_CALIBRATION_OK) {
-    usleep(1e6);
+    // usleep(1e6);
+    std::this_thread::sleep_for(std::chrono::microseconds(1000000));
     if (hdCheckCalibration() == HD_CALIBRATION_NEEDS_MANUAL_INPUT)
-      ROS_INFO("Please place the device into the inkwell for calibration");
+      RCLCPP_INFO(logger,"Please place the device into the inkwell for calibration.");
     else if (hdCheckCalibration() == HD_CALIBRATION_NEEDS_UPDATE) {
-      ROS_INFO("Calibration updated successfully");
+      RCLCPP_INFO(logger,"Calibration updated successfully calibration.");
       hdUpdateCalibration(calibrationStyle);
     }
     else
-      ROS_FATAL("Unknown calibration status");
+      RCLCPP_FATAL(logger,"Unknown calibration status");
   }
 }
 
-void *ros_publish(void *ptr) {
-  PhantomROS *omni_ros = (PhantomROS *) ptr;
-  int publish_rate;
-  ros::param::param(std::string("~publish_rate"), publish_rate, 1000);
-  ROS_INFO("Publishing PHaNTOM state at [%d] Hz", publish_rate);
-  ros::Rate loop_rate(publish_rate);
-  ros::AsyncSpinner spinner(2);
-  spinner.start();
 
-  while (ros::ok()) {
+void *ros_publish(std::shared_ptr<PhantomROS> omni_ros) 
+{
+  int publish_rate;
+  omni_ros->declare_parameter("publish_rate",rclcpp::PARAMETER_INTEGER);
+  omni_ros->get_parameter_or<int>("publish_rate", publish_rate, 100);
+  rclcpp::Rate loop_rate(publish_rate);
+ 
+  while (rclcpp::ok()) 
+  {
     omni_ros->publish_omni_state();
+    rclcpp::spin_some(omni_ros);
     loop_rate.sleep();
   }
   return NULL;
@@ -365,51 +385,62 @@ int main(int argc, char** argv) {
   ////////////////////////////////////////////////////////////////
   // Init ROS
   ////////////////////////////////////////////////////////////////
-  ros::init(argc, argv, "omni_haptic_node");
-  OmniState state;
-  PhantomROS omni_ros;
+  rclcpp::init(argc, argv);
 
   ////////////////////////////////////////////////////////////////
   // Init Phantom
   ////////////////////////////////////////////////////////////////
   HDErrorInfo error;
   HHD hHD;
+  hHD = hdInitDevice(DEVICE_NAME);
+
   // HDstring target_dev = HD_DEFAULT_DEVICE;
   // string dev_string;
+
+  /* 
   ros::NodeHandle nh("~");
   std::string device_name;
   nh.getParam("device_name", device_name);
   HDstring target_dev = device_name.c_str();
   hHD = hdInitDevice(target_dev);
+
+  */
+
+  auto global_logger = rclcpp::get_logger("omni_main");
+
   if (HD_DEVICE_ERROR(error = hdGetError())) {
-    //hduPrintError(stderr, &error, "Failed to initialize haptic device");
-    ROS_ERROR("Failed to initialize haptic device"); //: %s", &error);
+    RCLCPP_ERROR(global_logger, "Failed to initialize haptic device"); 
     return -1;
   }
-  ROS_INFO("Found %s.", hdGetString(HD_DEVICE_MODEL_TYPE));
+
+  RCLCPP_INFO(global_logger,"Found %s.", hdGetString(HD_DEVICE_MODEL_TYPE));
   hdEnable(HD_FORCE_OUTPUT);
   hdStartScheduler();
   if (HD_DEVICE_ERROR(error = hdGetError())) {
-    ROS_ERROR("Failed to start the scheduler"); //, &error);
+    RCLCPP_ERROR(global_logger,"Failed to start the scheduler"); 
     return -1;
   }
-  HHD_Auto_Calibration();
+  HHD_Auto_Calibration(); 
 
-  omni_ros.init(&state);
+  OmniState state;
+  std::shared_ptr<PhantomROS> omni_ros = std::make_shared<PhantomROS>();
+
+  omni_ros->init(&state);
   hdScheduleAsynchronous(omni_state_callback, &state,
       HD_MAX_SCHEDULER_PRIORITY);
 
-  
   ////////////////////////////////////////////////////////////////
   // Loop and publish
   ////////////////////////////////////////////////////////////////
-  pthread_t publish_thread;
-  pthread_create(&publish_thread, NULL, ros_publish, (void*) &omni_ros);
-  pthread_join(publish_thread, NULL);
+  std::thread publish_thread(ros_publish, omni_ros);
+  publish_thread.join();
 
-  ROS_INFO("Ending Session....");
+  RCLCPP_INFO(global_logger,"Ending Session....");
   hdStopScheduler();
   hdDisableDevice(hHD);
 
+  rclcpp::shutdown();
+
   return 0;
 }
+

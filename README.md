@@ -1,120 +1,44 @@
-3D Systems Geomagic Touch ROS Driver
-============
+3D Systems Geomagic Touch ROS2 Driver - Windows 
+For limited use only with system installed in MecHaRo-Lab at Technical University of Gdańsk.  
 
-ROS Packages for connecting *one* or *more* 3D Systems Geomagic Touch (previously known as Phantom Omni) haptic devices, **USB** & **HID** versions.
+**PC**
 
-For **HID Devices**, please read this [issue](https://github.com/bharatm11/Geomagic_Touch_ROS_Drivers/issues/17#issue-3540716107) and follow the guide below.
+Everything presented here is mean to be run on the PC Windows 10+.
+ 
+_Install_
 
-This repository has been forked from the original repository by Francisco Suárez Ruiz, [http://fsuarez6.github.io](http://fsuarez6.github.io) for the Sensable PHANToM haptic device (https://github.com/fsuarez6/phantom_omni).
+Install Touch drivers (USB) and OpenHaptics
 
-ROS packages developed by the [Group of Robots and Intelligent Machines](http://www.romin.upm.es/) from the [Universidad Politécnica de Madrid](http://www.upm.es/internacional). This group is part of the [Centre for Automation and Robotics](http://www.car.upm-csic.es/) (CAR UPM-CSIC). 
+Windows: 
 
-## Installation
-
-1. Install Dependencies
-
-```
-sudo apt-get install --no-install-recommends freeglut3-dev g++ libdrm-dev libexpat1-dev libglw1-mesa libglw1-mesa-dev libmotif-dev libncurses5-dev libraw1394-dev libx11-dev libxdamage-dev libxext-dev libxt-dev libxxf86vm-dev tcsh unzip x11proto-dri2-dev x11proto-gl-dev x11proto-print-dev
-```
-
-2. On Ubuntu 14.04:
-
-   1. Download and Extract OpenHaptics and Haptic Device drivers
-
-   Download drivers using instructions at: https://3dsystems.teamplatform.com/pages/102863?t=fptvcy2zbkcc  
-   If you cannot access that page, use `Old device drivers` on the bottom of this README
-
-   For **HID Devices**, download drivers from: https://support.3dsystems.com/s/article/OpenHaptics-for-Linux-Developer-Edition-v34?language=en_US
+https://support.3dsystems.com/s/article/OpenHaptics-for-Windows-Developer-Edition-v35?language=en_US
 
 
-   2. Install Openhaptics
-
-   ```
-   cd ~/openhaptics_3.4-0-developer-edition-amd64/
-   sudo ./install
-   # This gets installed in the following directory
-   /opt/OpenHaptics/ 
-   ```
-   3. Install Geomagic Driver
-
-   ```
-   cd ~/geomagic_touch_device_driver_2015.5-26-amd64/
-   sudo ./install
-   # This gets installed in the following directory:
-   /opt/geomagic_touch_device_driver/ 
-   ```
-   4. **(Only For 64-bit Systems)** Create Symbolic Links to OpenHaptics SDK Libraries 
-   ```
-   sudo ln -s /usr/lib/x86_64-linux-gnu/libraw1394.so.11.0.1 /usr/lib/libraw1394.so.8
-   sudo ln -s /usr/lib64/libPHANToMIO.so.4.3 /usr/lib/libPHANToMIO.so.4
-   sudo ln -s /usr/lib64/libHD.so.3.0.0 /usr/lib/libHD.so.3.0
-   sudo ln -s /usr/lib64/libHL.so.3.0.0 /usr/lib/libHL.so.3.0 
-   ```
-
-4. On Ubuntu 18.04+:  
-   Download and Install OpenHaptics and Haptic Device drivers using instructions at: https://support.3dsystems.com/s/article/OpenHaptics-for-Linux-Developer-Edition-v34?language=en_US  
-   If your Ubuntu version is not supported, use `Old device drivers` on the bottom of this README
-
-5. Device setup
-
-The haptic device always creates a COM Port as /dev/ttyACM0 and requires admin priviliges
-```
-chmod 777 /dev/ttyACM0
-```
-On Ubuntu 14.04, run Geomagic_Touch_Setup in /opt/geomagic_touch_device_driver/  
-On Ubuntu 18.04+, run Touch_Setup
-
-Ensure that the device serial number is displayed 
-
-For **HID** Devices, use ```/dev/hid-raw``` or ```/dev/hid ``` instead of ```/dev/ttyACM```
-
-5. Device Diagnostics
-
-On Ubuntu 14.04, run Geomagic_Touch_Diagnostic in /opt/geomagic_touch_device_driver/  
-On Ubuntu 18.04+, run Touch_Diagnostic
-
-This can be used to calibrate the device, read encoders, apply test forces etc. 
-
-6. Launch ROS Node
-
-Clone and build this repository.
-```
-cd <ROS_workspace>/devel
-source setup.bash
-roslaunch omni_common omni_state.launch 
+``` bash
+git clone -b jazzy https://github.com/micmzr/MecHaRo-Lab_IRB360.git
+cd MecHaRo-Lab_Touch\ws_ros2_touch
+colcon build
+call install\setup.bat
 ```
 
-Data from the haptic device can be read from the following topics:
+Linux:
 
-  /phantom/button
-  
-  /phantom/force_feedback
-  
-  /phantom/joint_states
-  
-  /phantom/pose
-  
-  /phantom/state 
+https://support.3dsystems.com/s/article/OpenHaptics-for-Linux-Developer-Edition-v34?language=en_US
 
-## Use Multiple Devices
 
-Multiple devices can be connected by adding a unique name to each device. **Following settings need to be made every time the devices are reconnected**:
+**_Run_**
 
-1. On Ubuntu 14.04, run Geomagic_Touch_Setup in /opt/geomagic_touch_device_driver/  
-   On Ubuntu 18.04+, run Touch_Setup
-
-2. Add a new name by pressing `Add...` button in `Device Name` section and typing that name in the pop-up window
-
-3. Select that name in the drop-down list of `Device Name`
-
-4. Select `Port Num` of the device which you want to add that name to
-
-5. Press `Apply`
-
-Example to run two devices (`Left Device` and `Right Device`):
+``` bash
+ros2 launch omni_common omni.py
 ```
-roslaunch omni_common dual_phantom.launch
+
+or
+
+``` bash
+ros2 run omni_common omni_state
 ```
+
+This repository has been forked from bharatm11/Geomagic_Touch_ROS_Drivers.
 
 ## Resources
 
