@@ -15,7 +15,7 @@ https://support.3dsystems.com/s/article/OpenHaptics-for-Windows-Developer-Editio
 
 
 ``` bash
-git clone -b jazzy https://github.com/micmzr/MecHaRo-Lab_IRB360.git
+git clone -b jazzy https://github.com/micmzr/MecHaRo-Lab_Touch.git
 cd MecHaRo-Lab_Touch\ws_ros2_touch
 colcon build
 call install\setup.bat
