@@ -13,6 +13,8 @@ Windows:
 
 https://support.3dsystems.com/s/article/OpenHaptics-for-Windows-Developer-Edition-v35?language=en_US
 
+Please note that the default OpenHaptics installation path is hardcoded in the omni_common package's CMakeList.txt file.
+
 
 ``` bash
 git clone -b jazzy https://github.com/micmzr/MecHaRo-Lab_Touch.git
@@ -25,6 +27,14 @@ Linux:
 
 https://support.3dsystems.com/s/article/OpenHaptics-for-Linux-Developer-Edition-v34?language=en_US
 
+
+``` bash
+git clone -b jazzy https://github.com/micmzr/MecHaRo-Lab_Touch.git
+cd MecHaRo-Lab_Touch\ws_ros2_touch
+rosdep install --ignore-src --from-path src/ -y --rosdistro $ROS_DISTRO
+colcon build
+source install/setup.bash
+```
 
 **_Run_**
 
