@@ -40,7 +40,7 @@ set(dependencies
   "tf2_msgs"
 )
 
-if(CMAKE_COMPILER_IS_MSVC)
+if(WIN32)
   set(OPENHAPTICS_INCLUDE_DIRS "C:\\OpenHaptics\\Developer\\3.5.0\\include\\" "C:\\OpenHaptics\\Developer\\3.5.0\\utilities\\include\\")
 
   add_library(HD STATIC IMPORTED)
