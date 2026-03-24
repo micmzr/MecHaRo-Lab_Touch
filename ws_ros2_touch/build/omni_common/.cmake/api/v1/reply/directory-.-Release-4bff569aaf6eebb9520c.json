@@ -1,0 +1,424 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install",
+			"ament_index_register_resource",
+			"ament_cmake_environment_generate_package_run_dependencies_marker",
+			"include",
+			"ament_execute_extensions",
+			"ament_package",
+			"ament_cmake_environment_generate_parent_prefix_path_marker",
+			"ament_environment_hooks",
+			"ament_generate_package_environment",
+			"ament_index_register_package",
+			"_ament_package"
+		],
+		"files" : 
+		[
+			"CMakeLists.txt",
+			"C:/robostack/.pixi/envs/jazzy/Library/share/ament_cmake_core/cmake/index/ament_index_register_resource.cmake",
+			"C:/robostack/.pixi/envs/jazzy/Library/share/ament_cmake_core/cmake/environment/ament_cmake_environment_package_hook.cmake",
+			"C:/robostack/.pixi/envs/jazzy/Library/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake",
+			"C:/robostack/.pixi/envs/jazzy/Library/share/ament_cmake_core/cmake/core/ament_package.cmake",
+			"C:/robostack/.pixi/envs/jazzy/Library/share/ament_cmake_core/cmake/environment_hooks/ament_environment_hooks.cmake",
+			"C:/robostack/.pixi/envs/jazzy/Library/share/ament_cmake_core/cmake/environment_hooks/ament_cmake_environment_hooks_package_hook.cmake",
+			"C:/robostack/.pixi/envs/jazzy/Library/share/ament_cmake_core/cmake/environment_hooks/ament_generate_package_environment.cmake",
+			"C:/robostack/.pixi/envs/jazzy/Library/share/ament_cmake_core/cmake/index/ament_index_register_package.cmake",
+			"C:/robostack/.pixi/envs/jazzy/Library/share/ament_cmake_core/cmake/index/ament_cmake_index_package_hook.cmake"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 67,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 71,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 85,
+				"parent" : 0
+			},
+			{
+				"command" : 4,
+				"file" : 4,
+				"line" : 66,
+				"parent" : 3
+			},
+			{
+				"command" : 3,
+				"file" : 3,
+				"line" : 48,
+				"parent" : 4
+			},
+			{
+				"file" : 2,
+				"parent" : 5
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 47,
+				"parent" : 6
+			},
+			{
+				"command" : 1,
+				"file" : 2,
+				"line" : 29,
+				"parent" : 7
+			},
+			{
+				"command" : 0,
+				"file" : 1,
+				"line" : 105,
+				"parent" : 8
+			},
+			{
+				"command" : 6,
+				"file" : 2,
+				"line" : 48,
+				"parent" : 6
+			},
+			{
+				"command" : 1,
+				"file" : 2,
+				"line" : 43,
+				"parent" : 10
+			},
+			{
+				"command" : 0,
+				"file" : 1,
+				"line" : 105,
+				"parent" : 11
+			},
+			{
+				"command" : 3,
+				"file" : 3,
+				"line" : 48,
+				"parent" : 4
+			},
+			{
+				"file" : 6,
+				"parent" : 13
+			},
+			{
+				"command" : 7,
+				"file" : 6,
+				"line" : 20,
+				"parent" : 14
+			},
+			{
+				"command" : 0,
+				"file" : 5,
+				"line" : 70,
+				"parent" : 15
+			},
+			{
+				"command" : 0,
+				"file" : 5,
+				"line" : 87,
+				"parent" : 15
+			},
+			{
+				"command" : 0,
+				"file" : 5,
+				"line" : 70,
+				"parent" : 15
+			},
+			{
+				"command" : 0,
+				"file" : 5,
+				"line" : 87,
+				"parent" : 15
+			},
+			{
+				"command" : 8,
+				"file" : 6,
+				"line" : 26,
+				"parent" : 14
+			},
+			{
+				"command" : 0,
+				"file" : 7,
+				"line" : 91,
+				"parent" : 20
+			},
+			{
+				"command" : 0,
+				"file" : 7,
+				"line" : 107,
+				"parent" : 20
+			},
+			{
+				"command" : 0,
+				"file" : 7,
+				"line" : 120,
+				"parent" : 20
+			},
+			{
+				"command" : 3,
+				"file" : 3,
+				"line" : 48,
+				"parent" : 4
+			},
+			{
+				"file" : 9,
+				"parent" : 24
+			},
+			{
+				"command" : 9,
+				"file" : 9,
+				"line" : 16,
+				"parent" : 25
+			},
+			{
+				"command" : 1,
+				"file" : 8,
+				"line" : 29,
+				"parent" : 26
+			},
+			{
+				"command" : 0,
+				"file" : 1,
+				"line" : 105,
+				"parent" : 27
+			},
+			{
+				"command" : 10,
+				"file" : 4,
+				"line" : 68,
+				"parent" : 3
+			},
+			{
+				"command" : 0,
+				"file" : 4,
+				"line" : 122,
+				"parent" : 29
+			},
+			{
+				"command" : 0,
+				"file" : 4,
+				"line" : 150,
+				"parent" : 29
+			},
+			{
+				"command" : 0,
+				"file" : 4,
+				"line" : 157,
+				"parent" : 29
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 10
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "lib/omni_common",
+			"paths" : 
+			[
+				"Release/omni.exe"
+			],
+			"targetId" : "omni::@6890427a1f51a3e7e1df",
+			"targetIndex" : 2,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"cxxModuleBmiTarget" : 
+			{
+				"id" : "omni::@6890427a1f51a3e7e1df",
+				"index" : 2
+			},
+			"destination" : "lib/omni_common",
+			"type" : "cxxModuleBmi"
+		},
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "lib/omni_common",
+			"paths" : 
+			[
+				"Release/omni_state.exe"
+			],
+			"targetId" : "omni_state::@6890427a1f51a3e7e1df",
+			"targetIndex" : 4,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"cxxModuleBmiTarget" : 
+			{
+				"id" : "omni_state::@6890427a1f51a3e7e1df",
+				"index" : 4
+			},
+			"destination" : "lib/omni_common",
+			"type" : "cxxModuleBmi"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "Unspecified",
+			"destination" : "share/omni_common/",
+			"paths" : 
+			[
+				"launch"
+			],
+			"type" : "directory"
+		},
+		{
+			"backtrace" : 9,
+			"component" : "Unspecified",
+			"destination" : "share/ament_index/resource_index/package_run_dependencies",
+			"paths" : 
+			[
+				"C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_common/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/omni_common"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 12,
+			"component" : "Unspecified",
+			"destination" : "share/ament_index/resource_index/parent_prefix_path",
+			"paths" : 
+			[
+				"C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_common/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/omni_common"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 16,
+			"component" : "Unspecified",
+			"destination" : "share/omni_common/environment",
+			"paths" : 
+			[
+				"C:/robostack/.pixi/envs/jazzy/Library/share/ament_cmake_core/cmake/environment_hooks/environment/ament_prefix_path.bat"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 17,
+			"component" : "Unspecified",
+			"destination" : "share/omni_common/environment",
+			"paths" : 
+			[
+				"C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_common/ament_cmake_environment_hooks/ament_prefix_path.dsv"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 18,
+			"component" : "Unspecified",
+			"destination" : "share/omni_common/environment",
+			"paths" : 
+			[
+				"C:/robostack/.pixi/envs/jazzy/Library/share/ament_cmake_core/cmake/environment_hooks/environment/path.bat"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 19,
+			"component" : "Unspecified",
+			"destination" : "share/omni_common/environment",
+			"paths" : 
+			[
+				"C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_common/ament_cmake_environment_hooks/path.dsv"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 21,
+			"component" : "Unspecified",
+			"destination" : "share/omni_common",
+			"paths" : 
+			[
+				"C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_common/ament_cmake_environment_hooks/local_setup.bat"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 22,
+			"component" : "Unspecified",
+			"destination" : "share/omni_common",
+			"paths" : 
+			[
+				"C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_common/ament_cmake_environment_hooks/local_setup.dsv"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 23,
+			"component" : "Unspecified",
+			"destination" : "share/omni_common",
+			"paths" : 
+			[
+				"C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_common/ament_cmake_environment_hooks/package.dsv"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 28,
+			"component" : "Unspecified",
+			"destination" : "share/ament_index/resource_index/packages",
+			"paths" : 
+			[
+				"C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_common/ament_cmake_index/share/ament_index/resource_index/packages/omni_common"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 30,
+			"component" : "Unspecified",
+			"destination" : "share/omni_common/cmake",
+			"paths" : 
+			[
+				"C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_common/ament_cmake_export_dependencies/ament_cmake_export_dependencies-extras.cmake"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 31,
+			"component" : "Unspecified",
+			"destination" : "share/omni_common/cmake",
+			"paths" : 
+			[
+				"C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_common/ament_cmake_core/omni_commonConfig.cmake",
+				"C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_common/ament_cmake_core/omni_commonConfig-version.cmake"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 32,
+			"component" : "Unspecified",
+			"destination" : "share/omni_common",
+			"paths" : 
+			[
+				"package.xml"
+			],
+			"type" : "file"
+		}
+	],
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	}
+}

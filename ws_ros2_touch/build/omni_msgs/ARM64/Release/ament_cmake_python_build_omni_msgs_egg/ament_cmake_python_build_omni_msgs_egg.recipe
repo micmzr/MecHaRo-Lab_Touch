@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <ProjectOutputs>
+    <ProjectOutput>
+      <FullPath>C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\ARM64\Release\ZERO_CHECK</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\ARM64\Release\ament_cmake_python_copy_omni_msgs</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\ARM64\Release\ament_cmake_python_build_omni_msgs_egg</FullPath>
+    </ProjectOutput>
+  </ProjectOutputs>
+  <ContentFiles />
+  <SatelliteDlls />
+  <NonRecipeFileRefs />
+</Project>

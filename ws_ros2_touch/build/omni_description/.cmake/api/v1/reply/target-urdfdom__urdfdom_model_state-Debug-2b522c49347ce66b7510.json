@@ -1,0 +1,120 @@
+{
+	"abstract" : true,
+	"artifacts" : 
+	[
+		{
+			"path" : "C:/robostack/.pixi/envs/jazzy/Library/bin/urdfdom_model_state.dll"
+		},
+		{
+			"path" : "C:/robostack/.pixi/envs/jazzy/Library/lib/urdfdom_model_state.lib"
+		}
+	],
+	"backtrace" : 9,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"include",
+			"find_package",
+			"set_target_properties"
+		],
+		"files" : 
+		[
+			"C:/robostack/.pixi/envs/jazzy/Library/lib/urdfdom/cmake/urdfdomExport.cmake",
+			"C:/robostack/.pixi/envs/jazzy/Library/lib/urdfdom/cmake/urdfdom-config.cmake",
+			"C:/robostack/.pixi/envs/jazzy/Library/share/urdf/cmake/ament_cmake_export_dependencies-extras.cmake",
+			"C:/robostack/.pixi/envs/jazzy/Library/share/urdf/cmake/urdfConfig.cmake",
+			"CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 4,
+				"line" : 13,
+				"parent" : 0
+			},
+			{
+				"file" : 3,
+				"parent" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 3,
+				"line" : 41,
+				"parent" : 2
+			},
+			{
+				"file" : 2,
+				"parent" : 3
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 21,
+				"parent" : 4
+			},
+			{
+				"file" : 1,
+				"parent" : 5
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 72,
+				"parent" : 6
+			},
+			{
+				"file" : 0,
+				"parent" : 7
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 86,
+				"parent" : 8
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 88,
+				"parent" : 8
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 10
+	},
+	"id" : "urdfdom::urdfdom_model_state::@6890427a1f51a3e7e1df",
+	"imported" : true,
+	"interfaceCompileDependencies" : 
+	[
+		{
+			"backtrace" : 10,
+			"id" : "urdfdom_headers::urdfdom_headers::@6890427a1f51a3e7e1df"
+		}
+	],
+	"interfaceLinkLibraries" : 
+	[
+		{
+			"backtrace" : 10,
+			"id" : "urdfdom_headers::urdfdom_headers::@6890427a1f51a3e7e1df"
+		}
+	],
+	"local" : true,
+	"name" : "urdfdom::urdfdom_model_state",
+	"nameOnDisk" : "urdfdom_model_state.dll",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sources" : [],
+	"type" : "SHARED_LIBRARY"
+}

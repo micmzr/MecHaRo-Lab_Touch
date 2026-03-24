@@ -1,0 +1,19 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 10
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "omni_msgs__py",
+		"source" : "C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/omni_msgs__py"
+	}
+}

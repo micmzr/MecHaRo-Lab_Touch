@@ -1,0 +1,119 @@
+{
+	"backtrace" : 0,
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : 
+		[
+			"CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 10
+	},
+	"dependencies" : 
+	[
+		{
+			"id" : "omni_msgs::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "omni_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "omni_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "omni_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "omni_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "omni_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "omni_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "omni_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "omni_msgs_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "omni_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "ament_cmake_python_build_omni_msgs_egg::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "omni_msgs_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "omni_msgs_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+	"isGeneratorProvided" : true,
+	"name" : "ALL_BUILD",
+	"orderDependencies" : 
+	[
+		{
+			"id" : "omni_msgs::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "omni_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "omni_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "omni_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "omni_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "omni_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "omni_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "omni_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "omni_msgs_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "omni_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "ament_cmake_python_build_omni_msgs_egg::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "omni_msgs_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "omni_msgs_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df"
+		}
+	],
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sources" : [],
+	"type" : "UTILITY"
+}

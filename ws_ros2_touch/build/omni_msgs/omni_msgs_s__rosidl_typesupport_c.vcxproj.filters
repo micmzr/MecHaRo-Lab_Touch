@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\rosidl_generator_py\omni_msgs\_omni_msgs_s.ep.rosidl_typesupport_c.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\src\omni_msgs\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{5005E0E2-EFBF-3704-BD9E-F8AC86FFDE52}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

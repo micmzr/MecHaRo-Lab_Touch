@@ -1,0 +1,24 @@
+^C:\PRACE\IMIE_N\MECHARO-LAB_TOUCH\WS_ROS2_TOUCH\BUILD\OMNI_MSGS\CMAKEFILES\971A3A41806A66A95FC5E58375D2D2DC\AMENT_CMAKE_PYTHON_BUILD_OMNI_MSGS_EGG.RULE
+setlocal
+cd C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\ament_cmake_python\omni_msgs
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+C:\robostack\.pixi\envs\jazzy\python.exe setup.py egg_info
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\PRACE\IMIE_N\MECHARO-LAB_TOUCH\WS_ROS2_TOUCH\SRC\OMNI_MSGS\CMAKELISTS.TXT
+setlocal
+C:\robostack\.pixi\envs\jazzy\Library\bin\cmake.exe -SC:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_msgs -BC:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs --check-stamp-file C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,51 @@
+-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26200.
+-- The C compiler identification is MSVC 19.44.35223.0
+-- The CXX compiler identification is MSVC 19.44.35223.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostarm64/arm64/cl.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostarm64/arm64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.5 (C:/robostack/.pixi/envs/jazzy/Library/share/ament_cmake/cmake)
+-- Found Python3: C:/robostack/.pixi/envs/jazzy/python.exe (found version "3.12.13") found components: Interpreter
+-- Found urdf: 2.10.0 (C:/robostack/.pixi/envs/jazzy/Library/share/urdf/cmake)
+-- Found TinyXML2 via Config file: C:/robostack/.pixi/envs/jazzy/Library/lib/cmake/tinyxml2
+-- Configuring done (5.3s)
+-- Generating done (0.1s)
+-- Build files have been written to: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_description
+Wersja programu MSBuild 17.14.40+3e7442088 dla .NET Framework
+
+  1>Checking Build System
+  Building Custom Rule C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_description/CMakeLists.txt
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//urdf
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//urdf/omni.dae
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//urdf/omni.robot.xml
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//urdf/omni.urdf
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//meshes
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//meshes/base.stl
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//meshes/lower_arm.stl
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//meshes/pen.stl
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//meshes/tip.stl
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//meshes/torso.stl
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//meshes/upper_arm.stl
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//meshes/wrist.stl
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//resources
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//resources/OmniRviz.png
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/ament_index/resource_index/package_run_dependencies/omni_description
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/ament_index/resource_index/parent_prefix_path/omni_description
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description/environment/ament_prefix_path.bat
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description/environment/ament_prefix_path.dsv
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description/environment/path.bat
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description/environment/path.dsv
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description/local_setup.bat
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description/local_setup.dsv
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description/package.dsv
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/ament_index/resource_index/packages/omni_description
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description/cmake/omni_descriptionConfig.cmake
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description/cmake/omni_descriptionConfig-version.cmake
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description/package.xml

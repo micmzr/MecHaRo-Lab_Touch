@@ -1,0 +1,8 @@
+C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_common/CMakeFiles/uninstall.dir
+C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_common/CMakeFiles/omni_common_uninstall.dir
+C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_common/CMakeFiles/omni.dir
+C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_common/CMakeFiles/omni_state.dir
+C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_common/CMakeFiles/RUN_TESTS.dir
+C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_common/CMakeFiles/INSTALL.dir
+C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_common/CMakeFiles/ALL_BUILD.dir
+C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_common/CMakeFiles/ZERO_CHECK.dir

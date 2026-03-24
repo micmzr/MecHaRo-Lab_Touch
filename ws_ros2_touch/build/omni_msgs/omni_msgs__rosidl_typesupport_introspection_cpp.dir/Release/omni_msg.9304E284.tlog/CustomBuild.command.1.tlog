@@ -1,0 +1,20 @@
+^C:\PRACE\IMIE_N\MECHARO-LAB_TOUCH\WS_ROS2_TOUCH\BUILD\OMNI_MSGS\CMAKEFILES\117DD4687C6395F7AC91D4F08DBF749B\OMNI_FEEDBACK__ROSIDL_TYPESUPPORT_INTROSPECTION_CPP.HPP.RULE
+setlocal
+C:\robostack\.pixi\envs\jazzy\python.exe C:/robostack/.pixi/envs/jazzy/Library/lib/rosidl_typesupport_introspection_cpp/rosidl_typesupport_introspection_cpp --generator-arguments-file C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/rosidl_typesupport_introspection_cpp__arguments.json
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\PRACE\IMIE_N\MECHARO-LAB_TOUCH\WS_ROS2_TOUCH\SRC\OMNI_MSGS\CMAKELISTS.TXT
+setlocal
+C:\robostack\.pixi\envs\jazzy\Library\bin\cmake.exe -SC:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_msgs -BC:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs --check-stamp-file C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,16 @@
+{
+  "package_name": "omni_msgs",
+  "output_dir": "C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/rosidl_generator_type_description/omni_msgs",
+  "idl_tuples": [
+    "C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/rosidl_adapter/omni_msgs:msg/OmniFeedback.idl",
+    "C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/rosidl_adapter/omni_msgs:msg/OmniButtonEvent.idl",
+    "C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/rosidl_adapter/omni_msgs:msg/OmniState.idl"
+  ],
+  "include_paths": [
+    "builtin_interfaces:C:/robostack/.pixi/envs/jazzy/Library/share/builtin_interfaces",
+    "geometry_msgs:C:/robostack/.pixi/envs/jazzy/Library/share/geometry_msgs",
+    "std_msgs:C:/robostack/.pixi/envs/jazzy/Library/share/std_msgs",
+    "sensor_msgs:C:/robostack/.pixi/envs/jazzy/Library/share/sensor_msgs",
+    "service_msgs:C:/robostack/.pixi/envs/jazzy/Library/share/service_msgs"
+  ]
+}

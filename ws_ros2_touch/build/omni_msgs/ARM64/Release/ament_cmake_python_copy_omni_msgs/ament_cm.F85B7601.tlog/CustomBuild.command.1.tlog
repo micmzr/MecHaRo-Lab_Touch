@@ -1,0 +1,20 @@
+^C:\PRACE\IMIE_N\MECHARO-LAB_TOUCH\WS_ROS2_TOUCH\BUILD\OMNI_MSGS\CMAKEFILES\971A3A41806A66A95FC5E58375D2D2DC\AMENT_CMAKE_PYTHON_COPY_OMNI_MSGS.RULE
+setlocal
+C:\robostack\.pixi\envs\jazzy\Library\bin\cmake.exe -E copy_directory C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/rosidl_generator_py/omni_msgs C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/ament_cmake_python/omni_msgs/omni_msgs
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\PRACE\IMIE_N\MECHARO-LAB_TOUCH\WS_ROS2_TOUCH\SRC\OMNI_MSGS\CMAKELISTS.TXT
+setlocal
+C:\robostack\.pixi\envs\jazzy\Library\bin\cmake.exe -SC:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_msgs -BC:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs --check-stamp-file C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

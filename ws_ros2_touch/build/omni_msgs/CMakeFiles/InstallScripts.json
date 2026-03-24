@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/cmake_install.cmake",
+		"C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/omni_msgs__py/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

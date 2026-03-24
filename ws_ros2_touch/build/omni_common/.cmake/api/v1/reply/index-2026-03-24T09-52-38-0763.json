@@ -1,0 +1,55 @@
+{
+	"cmake" : 
+	{
+		"generator" : 
+		{
+			"multiConfig" : true,
+			"name" : "Visual Studio 17 2022",
+			"platform" : "ARM64"
+		},
+		"paths" : 
+		{
+			"cmake" : "C:/robostack/.pixi/envs/jazzy/Library/bin/cmake.exe",
+			"cpack" : "C:/robostack/.pixi/envs/jazzy/Library/bin/cpack.exe",
+			"ctest" : "C:/robostack/.pixi/envs/jazzy/Library/bin/ctest.exe",
+			"root" : "C:/robostack/.pixi/envs/jazzy/Library/share/cmake-4.3"
+		},
+		"version" : 
+		{
+			"isDirty" : false,
+			"major" : 4,
+			"minor" : 3,
+			"patch" : 0,
+			"string" : "4.3.0",
+			"suffix" : ""
+		}
+	},
+	"objects" : 
+	[
+		{
+			"jsonFile" : "codemodel-v2-cde4fc183a3dbd160e82.json",
+			"kind" : "codemodel",
+			"version" : 
+			{
+				"major" : 2,
+				"minor" : 10
+			}
+		}
+	],
+	"reply" : 
+	{
+		"client-colcon-cmake" : 
+		{
+			"codemodel-v2" : 
+			{
+				"jsonFile" : "codemodel-v2-cde4fc183a3dbd160e82.json",
+				"kind" : "codemodel",
+				"version" : 
+				{
+					"major" : 2,
+					"minor" : 10
+				}
+			}
+		}
+	}
+}

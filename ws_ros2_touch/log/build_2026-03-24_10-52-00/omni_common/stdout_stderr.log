@@ -1,0 +1,74 @@
+CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26200.
+-- The C compiler identification is MSVC 19.44.35223.0
+-- The CXX compiler identification is MSVC 19.44.35223.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostarm64/arm64/cl.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostarm64/arm64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.5 (C:/robostack/.pixi/envs/jazzy/Library/share/ament_cmake/cmake)
+-- Found Python3: C:/robostack/.pixi/envs/jazzy/python.exe (found version "3.12.13") found components: Interpreter
+-- Found rclcpp: 28.1.16 (C:/robostack/.pixi/envs/jazzy/Library/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.7 (C:/robostack/.pixi/envs/jazzy/Library/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.7 (C:/robostack/.pixi/envs/jazzy/Library/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.3 (C:/robostack/.pixi/envs/jazzy/Library/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.3 (C:/robostack/.pixi/envs/jazzy/Library/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: C:/robostack/.pixi/envs/jazzy/Library/lib/libcrypto.lib (found version "3.6.1")
+-- Found FastRTPS: C:/robostack/.pixi/envs/jazzy/Library/include (Required is at least version "2.13")
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found geometry_msgs: 5.3.6 (C:/robostack/.pixi/envs/jazzy/Library/share/geometry_msgs/cmake)
+-- Found omni_msgs: 0.2.0 (C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/cmake)
+-- Found omni_description: 0.2.0 (C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description/cmake)
+-- Found tf2: 0.36.19 (C:/robostack/.pixi/envs/jazzy/Library/share/tf2/cmake)
+-- Found tf2_ros: 0.36.19 (C:/robostack/.pixi/envs/jazzy/Library/share/tf2_ros/cmake)
+-- Configuring done (6.1s)
+-- Generating done (0.8s)
+-- Build files have been written to: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_common
+Wersja programu MSBuild 17.14.40+3e7442088 dla .NET Framework
+
+  1>Checking Build System
+  Building Custom Rule C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_common/CMakeLists.txt
+  omni.cpp
+LINK : warning LNK4044: nierozpoznana opcja "/Wl,-defaultlib:C:/robostack/.pixi/envs/jazzy/lib/clang/19/lib/windows/clang_rt.builtins-x86_64.lib"; zignorowano [C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_common\omni.vcxproj]
+  omni.vcxproj -> C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_common\Release\omni.exe
+  Building Custom Rule C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_common/CMakeLists.txt
+  omni_state.cpp
+LINK : warning LNK4044: nierozpoznana opcja "/Wl,-defaultlib:C:/robostack/.pixi/envs/jazzy/lib/clang/19/lib/windows/clang_rt.builtins-x86_64.lib"; zignorowano [C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_common\omni_state.vcxproj]
+  omni_state.vcxproj -> C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_common\Release\omni_state.exe
+  Building Custom Rule C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_common/CMakeLists.txt
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_common/lib/omni_common/omni.exe
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_common/lib/omni_common/omni_state.exe
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_common/share/omni_common//launch
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_common/share/omni_common//launch/omni.py
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_common/share/omni_common//launch/omni.rviz
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_common/share/omni_common//launch/omni_state.launch
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_common/share/ament_index/resource_index/package_run_dependencies/omni_common
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_common/share/ament_index/resource_index/parent_prefix_path/omni_common
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_common/share/omni_common/environment/ament_prefix_path.bat
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_common/share/omni_common/environment/ament_prefix_path.dsv
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_common/share/omni_common/environment/path.bat
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_common/share/omni_common/environment/path.dsv
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_common/share/omni_common/local_setup.bat
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_common/share/omni_common/local_setup.dsv
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_common/share/omni_common/package.dsv
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_common/share/ament_index/resource_index/packages/omni_common
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_common/share/omni_common/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_common/share/omni_common/cmake/omni_commonConfig.cmake
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_common/share/omni_common/cmake/omni_commonConfig-version.cmake
+-- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_common/share/omni_common/package.xml

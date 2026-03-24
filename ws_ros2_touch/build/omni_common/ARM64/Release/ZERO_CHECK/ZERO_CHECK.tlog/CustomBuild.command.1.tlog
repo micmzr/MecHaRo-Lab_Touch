@@ -1,0 +1,10 @@
+^C:\PRACE\IMIE_N\MECHARO-LAB_TOUCH\WS_ROS2_TOUCH\BUILD\OMNI_COMMON\CMAKEFILES\7968412A0D49A6BC1538D875704F47E4\GENERATE.STAMP.RULE
+setlocal
+C:\robostack\.pixi\envs\jazzy\Library\bin\cmake.exe -SC:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_common -BC:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_common --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_common/omni_common.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

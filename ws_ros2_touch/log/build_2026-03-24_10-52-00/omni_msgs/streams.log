@@ -1,0 +1,330 @@
+[0.047s] Invoking command in 'c:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs': CFLAGS=/arm64EC CONDA_BACKUP_LDFLAGS=/machine:ARM64EC CXXFLAGS=/arm64EC OneDrive=C:\Users\mazur\OneDrive - Politechnika Gdańska OneDriveCommercial=C:\Users\mazur\OneDrive - Politechnika Gdańska PIXI_PROMPT=(robostack:jazzy) C:\robostack\.pixi\envs\jazzy\Library\bin\cmake.EXE c:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\src\omni_msgs -DCMAKE_INSTALL_PREFIX=c:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\install\omni_msgs -G Visual Studio 17 2022
+[0.093s] CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.093s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.093s]   CMake.
+[0.093s] 
+[0.093s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.093s]   to tell CMake that the project requires at least <min> but has been updated
+[0.093s]   to work with policies introduced by <max> or earlier.
+[0.093s] 
+[0.093s] 
+[0.109s] -- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26200.
+[1.500s] -- The C compiler identification is MSVC 19.44.35223.0
+[2.218s] -- The CXX compiler identification is MSVC 19.44.35223.0
+[2.281s] -- Detecting C compiler ABI info
+[3.031s] -- Detecting C compiler ABI info - done
+[3.062s] -- Check for working C compiler: C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostarm64/arm64/cl.exe - skipped
+[3.078s] -- Detecting C compile features
+[3.078s] -- Detecting C compile features - done
+[3.093s] -- Detecting CXX compiler ABI info
+[3.734s] -- Detecting CXX compiler ABI info - done
+[3.765s] -- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostarm64/arm64/cl.exe - skipped
+[3.781s] -- Detecting CXX compile features
+[3.781s] -- Detecting CXX compile features - done
+[3.843s] -- Found ament_cmake: 2.5.5 (C:/robostack/.pixi/envs/jazzy/Library/share/ament_cmake/cmake)
+[4.500s] -- Found Python3: C:/robostack/.pixi/envs/jazzy/python.exe (found version "3.12.13") found components: Interpreter
+[4.937s] -- Found builtin_interfaces: 2.0.3 (C:/robostack/.pixi/envs/jazzy/Library/share/builtin_interfaces/cmake)
+[5.109s] -- Found rosidl_generator_c: 4.6.7 (C:/robostack/.pixi/envs/jazzy/Library/share/rosidl_generator_c/cmake)
+[5.187s] -- Found rosidl_generator_cpp: 4.6.7 (C:/robostack/.pixi/envs/jazzy/Library/share/rosidl_generator_cpp/cmake)
+[5.297s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.375s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.468s] -- Found rosidl_default_generators: 1.6.0 (C:/robostack/.pixi/envs/jazzy/Library/share/rosidl_default_generators/cmake)
+[5.547s] -- Found rosidl_adapter: 4.6.7 (C:/robostack/.pixi/envs/jazzy/Library/share/rosidl_adapter/cmake)
+[5.578s] -- Found std_msgs: 5.3.6 (C:/robostack/.pixi/envs/jazzy/Library/share/std_msgs/cmake)
+[5.672s] -- Found geometry_msgs: 5.3.6 (C:/robostack/.pixi/envs/jazzy/Library/share/geometry_msgs/cmake)
+[5.750s] -- Found sensor_msgs: 5.3.6 (C:/robostack/.pixi/envs/jazzy/Library/share/sensor_msgs/cmake)
+[7.609s] -- Found ament_cmake_ros: 0.12.0 (C:/robostack/.pixi/envs/jazzy/Library/share/ament_cmake_ros/cmake)
+[10.172s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[11.140s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[11.156s] -- Found python_cmake_module: 0.11.1 (C:/robostack/.pixi/envs/jazzy/Library/share/python_cmake_module/cmake)
+[11.531s] -- Found PythonExtra: C:/robostack/.pixi/envs/jazzy/python.exe
+[14.656s] -- Found Python3: C:/robostack/.pixi/envs/jazzy/python.exe (found version "3.12.13") found components: Interpreter Development NumPy Development.Module Development.Embed
+[14.922s] -- Configuring done (14.8s)
+[15.812s] -- Generating done (0.9s)
+[16.437s] -- Build files have been written to: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs
+[16.468s] Invoked command in 'c:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs' returned '0': CFLAGS=/arm64EC CONDA_BACKUP_LDFLAGS=/machine:ARM64EC CXXFLAGS=/arm64EC OneDrive=C:\Users\mazur\OneDrive - Politechnika Gdańska OneDriveCommercial=C:\Users\mazur\OneDrive - Politechnika Gdańska PIXI_PROMPT=(robostack:jazzy) C:\robostack\.pixi\envs\jazzy\Library\bin\cmake.EXE c:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\src\omni_msgs -DCMAKE_INSTALL_PREFIX=c:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\install\omni_msgs -G Visual Studio 17 2022
+[16.484s] Invoking command in 'c:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs': CFLAGS=/arm64EC CL=/MP CONDA_BACKUP_LDFLAGS=/machine:ARM64EC CXXFLAGS=/arm64EC OneDrive=C:\Users\mazur\OneDrive - Politechnika Gdańska OneDriveCommercial=C:\Users\mazur\OneDrive - Politechnika Gdańska PIXI_PROMPT=(robostack:jazzy) C:\robostack\.pixi\envs\jazzy\Library\bin\cmake.EXE --build c:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs --config Release
+[16.625s] Wersja programu MSBuild 17.14.40+3e7442088 dla .NET Framework
+[16.656s] 
+[16.937s]   1>Checking Build System
+[17.156s]   Building Custom Rule C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_msgs/CMakeLists.txt
+[17.718s]   running egg_info
+[17.765s]   creating omni_msgs.egg-info
+[17.765s]   writing omni_msgs.egg-info\PKG-INFO
+[17.765s]   writing dependency_links to omni_msgs.egg-info\dependency_links.txt
+[17.765s]   writing top-level names to omni_msgs.egg-info\top_level.txt
+[17.765s]   writing manifest file 'omni_msgs.egg-info\SOURCES.txt'
+[17.890s]   reading manifest file 'omni_msgs.egg-info\SOURCES.txt'
+[17.890s]   writing manifest file 'omni_msgs.egg-info\SOURCES.txt'
+[17.922s]   Building Custom Rule C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_msgs/CMakeLists.txt
+[18.109s]   Generating type hashes for ROS interfaces
+[18.453s]   Building Custom Rule C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_msgs/CMakeLists.txt
+[18.609s]   Generating C++ code for ROS interfaces
+[19.047s]   Building Custom Rule C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_msgs/CMakeLists.txt
+[19.218s]   Generating C code for ROS interfaces
+[19.797s]   Building Custom Rule C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_msgs/CMakeLists.txt
+[20.015s]   omni_feedback__description.c
+[20.015s]   omni_feedback__functions.c
+[20.015s]   omni_feedback__type_support.c
+[20.015s]   omni_button_event__description.c
+[20.015s]   omni_button_event__functions.c
+[20.015s]   omni_button_event__type_support.c
+[20.015s]   omni_state__description.c
+[20.015s]   omni_state__functions.c
+[20.015s]   omni_state__type_support.c
+[20.203s] LINK : warning LNK4044: nierozpoznana opcja "/Wl,-defaultlib:C:/robostack/.pixi/envs/jazzy/lib/clang/19/lib/windows/clang_rt.builtins-x86_64.lib"; zignorowano [C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\omni_msgs__rosidl_generator_c.vcxproj]
+[20.218s]      Trwa tworzenie biblioteki C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/Release/omni_msgs__rosidl_generator_c.lib i obiektu C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/Release/omni_msgs__rosidl_generator_c.exp
+[20.328s]   omni_msgs__rosidl_generator_c.vcxproj -> C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\Release\omni_msgs__rosidl_generator_c.dll
+[20.406s]   Generating C type support dispatch for ROS interfaces
+[20.765s]   Building Custom Rule C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_msgs/CMakeLists.txt
+[20.937s]   omni_feedback__type_support.cpp
+[20.937s]   omni_button_event__type_support.cpp
+[20.937s]   omni_state__type_support.cpp
+[21.078s] LINK : warning LNK4044: nierozpoznana opcja "/Wl,-defaultlib:C:/robostack/.pixi/envs/jazzy/lib/clang/19/lib/windows/clang_rt.builtins-x86_64.lib"; zignorowano [C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\omni_msgs__rosidl_typesupport_c.vcxproj]
+[21.093s]      Trwa tworzenie biblioteki C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/Release/omni_msgs__rosidl_typesupport_c.lib i obiektu C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/Release/omni_msgs__rosidl_typesupport_c.exp
+[21.187s]   omni_msgs__rosidl_typesupport_c.vcxproj -> C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\Release\omni_msgs__rosidl_typesupport_c.dll
+[21.281s]   Generating C++ type support dispatch for ROS interfaces
+[21.625s]   Building Custom Rule C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_msgs/CMakeLists.txt
+[21.765s]   omni_feedback__type_support.cpp
+[21.765s]   omni_button_event__type_support.cpp
+[21.765s]   omni_state__type_support.cpp
+[22.265s] LINK : warning LNK4044: nierozpoznana opcja "/Wl,-defaultlib:C:/robostack/.pixi/envs/jazzy/lib/clang/19/lib/windows/clang_rt.builtins-x86_64.lib"; zignorowano [C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\omni_msgs__rosidl_typesupport_cpp.vcxproj]
+[22.297s]      Trwa tworzenie biblioteki C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/Release/omni_msgs__rosidl_typesupport_cpp.lib i obiektu C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/Release/omni_msgs__rosidl_typesupport_cpp.exp
+[22.390s]   omni_msgs__rosidl_typesupport_cpp.vcxproj -> C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\Release\omni_msgs__rosidl_typesupport_cpp.dll
+[22.468s]   Generating C type support for eProsima Fast-RTPS
+[22.937s]   Building Custom Rule C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_msgs/CMakeLists.txt
+[23.078s]   omni_feedback__type_support_c.cpp
+[23.078s]   omni_button_event__type_support_c.cpp
+[23.078s]   omni_state__type_support_c.cpp
+[23.515s] LINK : warning LNK4044: nierozpoznana opcja "/Wl,-defaultlib:C:/robostack/.pixi/envs/jazzy/lib/clang/19/lib/windows/clang_rt.builtins-x86_64.lib"; zignorowano [C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\omni_msgs__rosidl_typesupport_fastrtps_c.vcxproj]
+[23.531s]      Trwa tworzenie biblioteki C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/Release/omni_msgs__rosidl_typesupport_fastrtps_c.lib i obiektu C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/Release/omni_msgs__rosidl_typesupport_fastrtps_c.exp
+[23.609s]   omni_msgs__rosidl_typesupport_fastrtps_c.vcxproj -> C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\Release\omni_msgs__rosidl_typesupport_fastrtps_c.dll
+[23.687s]   Generating C++ type support for eProsima Fast-RTPS
+[24.109s]   Building Custom Rule C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_msgs/CMakeLists.txt
+[24.250s]   omni_feedback__type_support.cpp
+[24.250s]   omni_button_event__type_support.cpp
+[24.250s]   omni_state__type_support.cpp
+[24.640s] LINK : warning LNK4044: nierozpoznana opcja "/Wl,-defaultlib:C:/robostack/.pixi/envs/jazzy/lib/clang/19/lib/windows/clang_rt.builtins-x86_64.lib"; zignorowano [C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\omni_msgs__rosidl_typesupport_fastrtps_cpp.vcxproj]
+[24.656s]      Trwa tworzenie biblioteki C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/Release/omni_msgs__rosidl_typesupport_fastrtps_cpp.lib i obiektu C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/Release/omni_msgs__rosidl_typesupport_fastrtps_cpp.exp
+[24.734s]   omni_msgs__rosidl_typesupport_fastrtps_cpp.vcxproj -> C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\Release\omni_msgs__rosidl_typesupport_fastrtps_cpp.dll
+[24.812s]   Generating C introspection for ROS interfaces
+[25.203s]   Building Custom Rule C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_msgs/CMakeLists.txt
+[25.343s]   omni_feedback__type_support.c
+[25.343s]   omni_button_event__type_support.c
+[25.343s]   omni_state__type_support.c
+[25.453s] LINK : warning LNK4044: nierozpoznana opcja "/Wl,-defaultlib:C:/robostack/.pixi/envs/jazzy/lib/clang/19/lib/windows/clang_rt.builtins-x86_64.lib"; zignorowano [C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\omni_msgs__rosidl_typesupport_introspection_c.vcxproj]
+[25.468s]      Trwa tworzenie biblioteki C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/Release/omni_msgs__rosidl_typesupport_introspection_c.lib i obiektu C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/Release/omni_msgs__rosidl_typesupport_introspection_c.exp
+[25.531s]   omni_msgs__rosidl_typesupport_introspection_c.vcxproj -> C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\Release\omni_msgs__rosidl_typesupport_introspection_c.dll
+[25.593s]   Generating C++ introspection for ROS interfaces
+[25.937s]   Building Custom Rule C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_msgs/CMakeLists.txt
+[26.078s]   omni_feedback__type_support.cpp
+[26.078s]   omni_button_event__type_support.cpp
+[26.078s]   omni_state__type_support.cpp
+[26.453s] LINK : warning LNK4044: nierozpoznana opcja "/Wl,-defaultlib:C:/robostack/.pixi/envs/jazzy/lib/clang/19/lib/windows/clang_rt.builtins-x86_64.lib"; zignorowano [C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\omni_msgs__rosidl_typesupport_introspection_cpp.vcxproj]
+[26.484s]      Trwa tworzenie biblioteki C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/Release/omni_msgs__rosidl_typesupport_introspection_cpp.lib i obiektu C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/Release/omni_msgs__rosidl_typesupport_introspection_cpp.exp
+[26.578s]   omni_msgs__rosidl_typesupport_introspection_cpp.vcxproj -> C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\Release\omni_msgs__rosidl_typesupport_introspection_cpp.dll
+[26.625s]   Building Custom Rule C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_msgs/CMakeLists.txt
+[26.781s]   Generating Python code for ROS interfaces
+[27.375s]   Building Custom Rule C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/omni_msgs__py/CMakeLists.txt
+[27.484s]   Building Custom Rule C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_msgs/CMakeLists.txt
+[27.625s]   _omni_feedback_s.c
+[27.625s]   _omni_button_event_s.c
+[27.625s]   _omni_state_s.c
+[27.859s] LINK : warning LNK4044: nierozpoznana opcja "/Wl,-defaultlib:C:/robostack/.pixi/envs/jazzy/lib/clang/19/lib/windows/clang_rt.builtins-x86_64.lib"; zignorowano [C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\omni_msgs__rosidl_generator_py.vcxproj]
+[27.890s]      Trwa tworzenie biblioteki C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/Release/omni_msgs__rosidl_generator_py.lib i obiektu C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/Release/omni_msgs__rosidl_generator_py.exp
+[27.968s]   omni_msgs__rosidl_generator_py.vcxproj -> C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\Release\omni_msgs__rosidl_generator_py.dll
+[28.031s]   Building Custom Rule C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_msgs/CMakeLists.txt
+[28.140s]   _omni_msgs_s.ep.rosidl_typesupport_c.c
+[28.312s] LINK : warning LNK4044: nierozpoznana opcja "/Wl,-defaultlib:C:/robostack/.pixi/envs/jazzy/lib/clang/19/lib/windows/clang_rt.builtins-x86_64.lib"; zignorowano [C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\omni_msgs_s__rosidl_typesupport_c.vcxproj]
+[28.312s]      Trwa tworzenie biblioteki C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/Release/omni_msgs_s__rosidl_typesupport_c.lib i obiektu C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/Release/omni_msgs_s__rosidl_typesupport_c.exp
+[28.422s]   omni_msgs_s__rosidl_typesupport_c.vcxproj -> C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\rosidl_generator_py\omni_msgs\Release\omni_msgs_s__rosidl_typesupport_c.pyd
+[28.468s]   Building Custom Rule C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_msgs/CMakeLists.txt
+[28.593s]   _omni_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[28.765s] LINK : warning LNK4044: nierozpoznana opcja "/Wl,-defaultlib:C:/robostack/.pixi/envs/jazzy/lib/clang/19/lib/windows/clang_rt.builtins-x86_64.lib"; zignorowano [C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\omni_msgs_s__rosidl_typesupport_fastrtps_c.vcxproj]
+[28.797s]      Trwa tworzenie biblioteki C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/Release/omni_msgs_s__rosidl_typesupport_fastrtps_c.lib i obiektu C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/Release/omni_msgs_s__rosidl_typesupport_fastrtps_c.exp
+[28.859s]   omni_msgs_s__rosidl_typesupport_fastrtps_c.vcxproj -> C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\rosidl_generator_py\omni_msgs\Release\omni_msgs_s__rosidl_typesupport_fastrtps_c.pyd
+[28.937s]   Building Custom Rule C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_msgs/CMakeLists.txt
+[29.062s]   _omni_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[29.218s] LINK : warning LNK4044: nierozpoznana opcja "/Wl,-defaultlib:C:/robostack/.pixi/envs/jazzy/lib/clang/19/lib/windows/clang_rt.builtins-x86_64.lib"; zignorowano [C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\omni_msgs_s__rosidl_typesupport_introspection_c.vcxproj]
+[29.234s]      Trwa tworzenie biblioteki C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/Release/omni_msgs_s__rosidl_typesupport_introspection_c.lib i obiektu C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/build/omni_msgs/Release/omni_msgs_s__rosidl_typesupport_introspection_c.exp
+[29.297s]   omni_msgs_s__rosidl_typesupport_introspection_c.vcxproj -> C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\rosidl_generator_py\omni_msgs\Release\omni_msgs_s__rosidl_typesupport_introspection_c.pyd
+[29.359s]   Building Custom Rule C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_msgs/CMakeLists.txt
+[29.468s] Invoked command in 'c:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs' returned '0': CFLAGS=/arm64EC CL=/MP CONDA_BACKUP_LDFLAGS=/machine:ARM64EC CXXFLAGS=/arm64EC OneDrive=C:\Users\mazur\OneDrive - Politechnika Gdańska OneDriveCommercial=C:\Users\mazur\OneDrive - Politechnika Gdańska PIXI_PROMPT=(robostack:jazzy) C:\robostack\.pixi\envs\jazzy\Library\bin\cmake.EXE --build c:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs --config Release
+[29.484s] Invoking command in 'c:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs': CFLAGS=/arm64EC CONDA_BACKUP_LDFLAGS=/machine:ARM64EC CXXFLAGS=/arm64EC OneDrive=C:\Users\mazur\OneDrive - Politechnika Gdańska OneDriveCommercial=C:\Users\mazur\OneDrive - Politechnika Gdańska PIXI_PROMPT=(robostack:jazzy) C:\robostack\.pixi\envs\jazzy\Library\bin\cmake.EXE --install c:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs --config Release
+[29.515s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/ament_index/resource_index/rosidl_interfaces/omni_msgs
+[29.515s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/msg/OmniFeedback.json
+[29.515s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/msg/OmniButtonEvent.json
+[29.515s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/msg/OmniState.json
+[29.515s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs
+[29.515s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg
+[29.515s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail
+[29.515s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_button_event__description.c
+[29.531s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_button_event__functions.c
+[29.531s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_button_event__functions.h
+[29.531s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_button_event__struct.h
+[29.531s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_button_event__type_support.c
+[29.531s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_button_event__type_support.h
+[29.531s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_feedback__description.c
+[29.531s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_feedback__functions.c
+[29.531s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_feedback__functions.h
+[29.531s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_feedback__struct.h
+[29.531s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_feedback__type_support.c
+[29.531s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_feedback__type_support.h
+[29.531s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_state__description.c
+[29.531s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_state__functions.c
+[29.531s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_state__functions.h
+[29.531s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_state__struct.h
+[29.531s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_state__type_support.c
+[29.531s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_state__type_support.h
+[29.547s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/omni_button_event.h
+[29.547s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/omni_feedback.h
+[29.547s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/omni_state.h
+[29.547s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/rosidl_generator_c__visibility_control.h
+[29.547s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/lib/omni_msgs__rosidl_generator_c.lib
+[29.547s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/bin/omni_msgs__rosidl_generator_c.dll
+[29.547s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs
+[29.547s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg
+[29.547s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail
+[29.547s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_button_event__rosidl_typesupport_fastrtps_c.h
+[29.547s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_feedback__rosidl_typesupport_fastrtps_c.h
+[29.547s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_state__rosidl_typesupport_fastrtps_c.h
+[29.547s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[29.547s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/lib/omni_msgs__rosidl_typesupport_fastrtps_c.lib
+[29.547s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/bin/omni_msgs__rosidl_typesupport_fastrtps_c.dll
+[29.547s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs
+[29.547s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg
+[29.547s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail
+[29.547s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_button_event__builder.hpp
+[29.547s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_button_event__struct.hpp
+[29.547s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_button_event__traits.hpp
+[29.562s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_button_event__type_support.hpp
+[29.562s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_feedback__builder.hpp
+[29.562s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_feedback__struct.hpp
+[29.562s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_feedback__traits.hpp
+[29.562s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_feedback__type_support.hpp
+[29.562s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_state__builder.hpp
+[29.562s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_state__struct.hpp
+[29.562s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_state__traits.hpp
+[29.562s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_state__type_support.hpp
+[29.562s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/omni_button_event.hpp
+[29.562s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/omni_feedback.hpp
+[29.562s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/omni_state.hpp
+[29.562s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[29.562s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs
+[29.562s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg
+[29.562s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail
+[29.562s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/dds_fastrtps
+[29.562s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_button_event__rosidl_typesupport_fastrtps_cpp.hpp
+[29.562s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_feedback__rosidl_typesupport_fastrtps_cpp.hpp
+[29.562s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_state__rosidl_typesupport_fastrtps_cpp.hpp
+[29.562s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[29.562s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/lib/omni_msgs__rosidl_typesupport_fastrtps_cpp.lib
+[29.578s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/bin/omni_msgs__rosidl_typesupport_fastrtps_cpp.dll
+[29.578s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs
+[29.578s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg
+[29.578s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail
+[29.578s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_button_event__rosidl_typesupport_introspection_c.h
+[29.578s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_button_event__type_support.c
+[29.578s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_feedback__rosidl_typesupport_introspection_c.h
+[29.578s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_feedback__type_support.c
+[29.578s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_state__rosidl_typesupport_introspection_c.h
+[29.578s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_state__type_support.c
+[29.578s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[29.578s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/lib/omni_msgs__rosidl_typesupport_introspection_c.lib
+[29.578s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/bin/omni_msgs__rosidl_typesupport_introspection_c.dll
+[29.578s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/lib/omni_msgs__rosidl_typesupport_c.lib
+[29.578s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/bin/omni_msgs__rosidl_typesupport_c.dll
+[29.578s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs
+[29.578s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg
+[29.578s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail
+[29.578s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_button_event__rosidl_typesupport_introspection_cpp.hpp
+[29.578s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_button_event__type_support.cpp
+[29.578s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_feedback__rosidl_typesupport_introspection_cpp.hpp
+[29.593s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_feedback__type_support.cpp
+[29.593s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_state__rosidl_typesupport_introspection_cpp.hpp
+[29.593s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/include/omni_msgs/omni_msgs/msg/detail/omni_state__type_support.cpp
+[29.593s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/lib/omni_msgs__rosidl_typesupport_introspection_cpp.lib
+[29.593s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/bin/omni_msgs__rosidl_typesupport_introspection_cpp.dll
+[29.593s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/lib/omni_msgs__rosidl_typesupport_cpp.lib
+[29.593s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/bin/omni_msgs__rosidl_typesupport_cpp.dll
+[29.593s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/environment/pythonpath.bat
+[29.593s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/environment/pythonpath.dsv
+[29.593s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs-0.2.0-py3.12.egg-info
+[29.593s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs-0.2.0-py3.12.egg-info/dependency_links.txt
+[29.593s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs-0.2.0-py3.12.egg-info/PKG-INFO
+[29.593s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs-0.2.0-py3.12.egg-info/SOURCES.txt
+[29.593s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs-0.2.0-py3.12.egg-info/top_level.txt
+[29.609s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs
+[29.609s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs/msg
+[29.609s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs/msg/_omni_button_event.py
+[29.609s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs/msg/_omni_button_event_s.c
+[29.609s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs/msg/_omni_feedback.py
+[29.609s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs/msg/_omni_feedback_s.c
+[29.609s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs/msg/_omni_state.py
+[29.609s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs/msg/_omni_state_s.c
+[29.609s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs/msg/__init__.py
+[29.609s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs/Release
+[29.609s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs/Release/omni_msgs_s__rosidl_typesupport_c.pyd
+[29.609s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs/Release/omni_msgs_s__rosidl_typesupport_fastrtps_c.pyd
+[29.609s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs/Release/omni_msgs_s__rosidl_typesupport_introspection_c.pyd
+[29.609s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs/_omni_msgs_s.ep.rosidl_typesupport_c.c
+[29.609s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs/_omni_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[29.609s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs/_omni_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[29.609s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs/__init__.py
+[29.734s] Listing 'C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs'...
+[29.734s] Listing 'C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs\\Release'...
+[29.734s] Compiling 'C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs\\__init__.py'...
+[29.734s] Listing 'C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs\\msg'...
+[29.734s] Compiling 'C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs\\msg\\__init__.py'...
+[29.734s] Compiling 'C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs\\msg\\_omni_button_event.py'...
+[29.734s] Compiling 'C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs\\msg\\_omni_feedback.py'...
+[29.734s] Compiling 'C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs\\msg\\_omni_state.py'...
+[29.734s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs/omni_msgs_s__rosidl_typesupport_fastrtps_c.pyd
+[29.750s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs/omni_msgs_s__rosidl_typesupport_introspection_c.pyd
+[29.750s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/Lib/site-packages/omni_msgs/omni_msgs_s__rosidl_typesupport_c.pyd
+[29.750s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/lib/omni_msgs__rosidl_generator_py.lib
+[29.750s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/bin/omni_msgs__rosidl_generator_py.dll
+[29.750s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/msg/OmniFeedback.idl
+[29.750s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/msg/OmniButtonEvent.idl
+[29.750s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/msg/OmniState.idl
+[29.750s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/msg/OmniFeedback.msg
+[29.750s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/msg/OmniButtonEvent.msg
+[29.750s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/msg/OmniState.msg
+[29.750s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/ament_index/resource_index/package_run_dependencies/omni_msgs
+[29.750s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/ament_index/resource_index/parent_prefix_path/omni_msgs
+[29.750s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/environment/ament_prefix_path.bat
+[29.750s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/environment/ament_prefix_path.dsv
+[29.750s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/environment/path.bat
+[29.765s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/environment/path.dsv
+[29.765s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/local_setup.bat
+[29.765s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/local_setup.dsv
+[29.765s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/package.dsv
+[29.765s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/ament_index/resource_index/packages/omni_msgs
+[29.765s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/cmake/export_omni_msgs__rosidl_generator_cExport.cmake
+[29.765s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/cmake/export_omni_msgs__rosidl_generator_cExport-release.cmake
+[29.765s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/cmake/export_omni_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[29.765s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/cmake/export_omni_msgs__rosidl_typesupport_fastrtps_cExport-release.cmake
+[29.765s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/cmake/export_omni_msgs__rosidl_generator_cppExport.cmake
+[29.765s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/cmake/export_omni_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[29.765s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/cmake/export_omni_msgs__rosidl_typesupport_fastrtps_cppExport-release.cmake
+[29.765s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/cmake/omni_msgs__rosidl_typesupport_introspection_cExport.cmake
+[29.781s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/cmake/omni_msgs__rosidl_typesupport_introspection_cExport-release.cmake
+[29.781s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/cmake/omni_msgs__rosidl_typesupport_cExport.cmake
+[29.781s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/cmake/omni_msgs__rosidl_typesupport_cExport-release.cmake
+[29.781s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/cmake/omni_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[29.781s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/cmake/omni_msgs__rosidl_typesupport_introspection_cppExport-release.cmake
+[29.781s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/cmake/omni_msgs__rosidl_typesupport_cppExport.cmake
+[29.781s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/cmake/omni_msgs__rosidl_typesupport_cppExport-release.cmake
+[29.781s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/cmake/export_omni_msgs__rosidl_generator_pyExport.cmake
+[29.781s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/cmake/export_omni_msgs__rosidl_generator_pyExport-release.cmake
+[29.781s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/cmake/rosidl_cmake-extras.cmake
+[29.781s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[29.781s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[29.781s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[29.781s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[29.781s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[29.781s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[29.781s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/cmake/omni_msgsConfig.cmake
+[29.781s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/cmake/omni_msgsConfig-version.cmake
+[29.797s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_msgs/share/omni_msgs/package.xml
+[29.812s] Invoked command in 'c:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs' returned '0': CFLAGS=/arm64EC CONDA_BACKUP_LDFLAGS=/machine:ARM64EC CXXFLAGS=/arm64EC OneDrive=C:\Users\mazur\OneDrive - Politechnika Gdańska OneDriveCommercial=C:\Users\mazur\OneDrive - Politechnika Gdańska PIXI_PROMPT=(robostack:jazzy) C:\robostack\.pixi\envs\jazzy\Library\bin\cmake.EXE --install c:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs --config Release

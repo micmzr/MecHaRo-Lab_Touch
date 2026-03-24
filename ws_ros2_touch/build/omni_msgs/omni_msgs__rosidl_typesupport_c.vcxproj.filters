@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\rosidl_typesupport_c\omni_msgs\msg\omni_feedback__type_support.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\rosidl_typesupport_c\omni_msgs\msg\omni_button_event__type_support.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\rosidl_typesupport_c\omni_msgs\msg\omni_state__type_support.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_msgs\CMakeFiles\92e642e1548ef668a3ab1f0105fea282\omni_feedback__type_support.cpp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\src\omni_msgs\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{D6C10FD1-AB59-3091-9DD0-11AEA633D6D4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{5005E0E2-EFBF-3704-BD9E-F8AC86FFDE52}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

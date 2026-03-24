@@ -1,0 +1,33 @@
+[0.063s] Invoking command in 'c:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_description': CFLAGS=/arm64EC CL=/MP CONDA_BACKUP_LDFLAGS=/machine:ARM64EC CXXFLAGS=/arm64EC OneDrive=C:\Users\mazur\OneDrive - Politechnika Gdańska OneDriveCommercial=C:\Users\mazur\OneDrive - Politechnika Gdańska PIXI_PROMPT=(robostack:jazzy) C:\robostack\.pixi\envs\jazzy\Library\bin\cmake.EXE --build c:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_description --config Release
+[0.266s] Wersja programu MSBuild 17.14.40+3e7442088 dla .NET Framework
+[0.297s] 
+[0.547s] Invoked command in 'c:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_description' returned '0': CFLAGS=/arm64EC CL=/MP CONDA_BACKUP_LDFLAGS=/machine:ARM64EC CXXFLAGS=/arm64EC OneDrive=C:\Users\mazur\OneDrive - Politechnika Gdańska OneDriveCommercial=C:\Users\mazur\OneDrive - Politechnika Gdańska PIXI_PROMPT=(robostack:jazzy) C:\robostack\.pixi\envs\jazzy\Library\bin\cmake.EXE --build c:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_description --config Release
+[0.609s] Invoking command in 'c:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_description': CFLAGS=/arm64EC CONDA_BACKUP_LDFLAGS=/machine:ARM64EC CXXFLAGS=/arm64EC OneDrive=C:\Users\mazur\OneDrive - Politechnika Gdańska OneDriveCommercial=C:\Users\mazur\OneDrive - Politechnika Gdańska PIXI_PROMPT=(robostack:jazzy) C:\robostack\.pixi\envs\jazzy\Library\bin\cmake.EXE --install c:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_description --config Release
+[0.656s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//urdf
+[0.656s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//urdf/omni.dae
+[0.656s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//urdf/omni.robot.xml
+[0.656s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//urdf/omni.urdf
+[0.656s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//meshes
+[0.656s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//meshes/base.stl
+[0.656s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//meshes/lower_arm.stl
+[0.656s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//meshes/pen.stl
+[0.656s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//meshes/tip.stl
+[0.656s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//meshes/torso.stl
+[0.656s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//meshes/upper_arm.stl
+[0.656s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//meshes/wrist.stl
+[0.656s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//resources
+[0.656s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description//resources/OmniRviz.png
+[0.656s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/ament_index/resource_index/package_run_dependencies/omni_description
+[0.656s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/ament_index/resource_index/parent_prefix_path/omni_description
+[0.656s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description/environment/ament_prefix_path.bat
+[0.656s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description/environment/ament_prefix_path.dsv
+[0.656s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description/environment/path.bat
+[0.656s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description/environment/path.dsv
+[0.656s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description/local_setup.bat
+[0.656s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description/local_setup.dsv
+[0.656s] -- Installing: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description/package.dsv
+[0.656s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/ament_index/resource_index/packages/omni_description
+[0.656s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description/cmake/omni_descriptionConfig.cmake
+[0.656s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description/cmake/omni_descriptionConfig-version.cmake
+[0.656s] -- Up-to-date: C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/install/omni_description/share/omni_description/package.xml
+[0.672s] Invoked command in 'c:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_description' returned '0': CFLAGS=/arm64EC CONDA_BACKUP_LDFLAGS=/machine:ARM64EC CXXFLAGS=/arm64EC OneDrive=C:\Users\mazur\OneDrive - Politechnika Gdańska OneDriveCommercial=C:\Users\mazur\OneDrive - Politechnika Gdańska PIXI_PROMPT=(robostack:jazzy) C:\robostack\.pixi\envs\jazzy\Library\bin\cmake.EXE --install c:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_description --config Release

@@ -19,6 +19,7 @@
 #include <HDU/hduError.h>
 #include <HDU/hduVector.h>
 #include <HDU/hduMatrix.h>
+#include <HDU/hduQuaternion.h>
 
 #include "omni_msgs/msg/omni_button_event.hpp"
 #include "omni_msgs/msg/omni_feedback.hpp"
@@ -39,7 +40,8 @@ struct OmniState {
   hduVector3Dd out_vel3;
   hduVector3Dd pos_hist1; //3x1 history of position used for 2nd order backward difference estimate of velocity
   hduVector3Dd pos_hist2;
-  hduVector3Dd rot;
+  hduVector3Dd gimbal_angles;
+  hduQuaternion rot;
   hduVector3Dd joints;
   hduVector3Dd force;   //3 element double vector force[0], force[1], force[2]
   float thetas[7];
@@ -144,8 +146,15 @@ public:
     geometry_msgs::msg::PoseStamped pose_stamped;
     pose_stamped.header.frame_id = link_names[6].c_str();
     pose_stamped.header.stamp = this->get_clock()->now();
-    pose_stamped.pose.position.x = 0.0;   //was 0.03 to end of phantom
-    pose_stamped.pose.orientation.w = 1.;
+    // Position
+    pose_stamped.pose.position.x = state->position[0]/1000.0;
+    pose_stamped.pose.position.y = state->position[1]/1000.0;
+    pose_stamped.pose.position.z = state->position[2]/1000.0;
+    // Orientation
+    pose_stamped.pose.orientation.x = state->rot.v()[0];
+    pose_stamped.pose.orientation.y = state->rot.v()[1];
+    pose_stamped.pose.orientation.z = state->rot.v()[2];
+    pose_stamped.pose.orientation.w = state->rot.s();
     pose_publisher->publish(pose_stamped);
 
     if ((state->buttons[0] != state->buttons_prev[0])
@@ -197,7 +206,13 @@ HDCallbackCode HDCALLBACK omni_state_callback(void *pUserData)
     }
   hdBeginFrame(hdGetCurrentDevice());
   //Get angles, set forces
-  hdGetDoublev(HD_CURRENT_GIMBAL_ANGLES, omni_state->rot);
+  hduVector3Dd gimbal_angles;
+  hdGetDoublev(HD_CURRENT_GIMBAL_ANGLES, gimbal_angles);
+  hduMatrix transform;
+  hdGetDoublev(HD_CURRENT_TRANSFORM, transform);
+  hduMatrix rotation(transform);
+  rotation.getRotationMatrix(rotation);
+  omni_state->rot = hduQuaternion(rotation);
   hdGetDoublev(HD_CURRENT_POSITION, omni_state->position);
   hdGetDoublev(HD_CURRENT_JOINT_ANGLES, omni_state->joints);
 
@@ -221,6 +236,12 @@ HDCallbackCode HDCALLBACK omni_state_callback(void *pUserData)
         - 0.001 * omni_state->velocity;
   }
 
+  //~ // Set forces if locked
+  //~ if (omni_state->lock == true) {
+    //~ omni_state->force = 0.04 * omni_state->units_ratio * (omni_state->lock_pos - omni_state->position)
+        //~ - 0.001 * omni_state->velocity;
+  //~ }
+  
   hdSetDoublev(HD_CURRENT_FORCE, omni_state->force);
 
   //Get buttons
@@ -239,8 +260,8 @@ HDCallbackCode HDCALLBACK omni_state_callback(void *pUserData)
   }
 
   float t[7] = { 0., (float) omni_state->joints[0], (float) omni_state->joints[1],
-      (float) (omni_state->joints[2] - omni_state->joints[1]), (float) omni_state->rot[0],
-      (float) omni_state->rot[1], (float) omni_state->rot[2] };
+      (float) (omni_state->joints[2] - omni_state->joints[1]), (float) omni_state->gimbal_angles[0],
+      (float) omni_state->gimbal_angles[1], (float) omni_state->gimbal_angles[2] };
   for (int i = 0; i < 7; i++)
     omni_state->thetas[i] = t[i];
   return HD_CALLBACK_CONTINUE;
