@@ -1,8 +1,0 @@
-Wersja programu MSBuild 17.14.40+3e7442088 dla .NET Framework
-
-  omni.cpp
-C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\src\omni_common\src\omni.cpp(216,39): error C2039: „units_ratio”: nie jest składową elementu „OmniState” [C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_common\omni.vcxproj]
-      C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\src\omni_common\src\omni.cpp(32,8):
-      zobacz deklarację „OmniState”
-  
-  omni_state.vcxproj -> C:\Prace\Imie_N\MecHaRo-Lab_Touch\ws_ros2_touch\build\omni_common\Release\omni_state.exe

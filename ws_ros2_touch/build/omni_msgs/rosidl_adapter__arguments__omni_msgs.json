@@ -1,8 +1,0 @@
-{
-  "package_name": "omni_msgs",
-  "non_idl_tuples": [
-    "C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_msgs:msg/OmniFeedback.msg",
-    "C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_msgs:msg/OmniButtonEvent.msg",
-    "C:/Prace/Imie_N/MecHaRo-Lab_Touch/ws_ros2_touch/src/omni_msgs:msg/OmniState.msg"
-  ]
-}
