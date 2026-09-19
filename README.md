@@ -17,7 +17,7 @@ Please note that the default OpenHaptics installation path is hardcoded in the o
 
 
 ``` bash
-git clone -b jazzy https://github.com/micmzr/MecHaRo-Lab_Touch.git
+git clone -b lyrical https://github.com/micmzr/MecHaRo-Lab_Touch.git
 cd MecHaRo-Lab_Touch\ws_ros2_touch
 colcon build
 call install\setup.bat
@@ -29,7 +29,7 @@ https://support.3dsystems.com/s/article/OpenHaptics-for-Linux-Developer-Edition-
 
 
 ``` bash
-git clone -b jazzy https://github.com/micmzr/MecHaRo-Lab_Touch.git
+git clone -b lyrical https://github.com/micmzr/MecHaRo-Lab_Touch.git
 cd MecHaRo-Lab_Touch\ws_ros2_touch
 rosdep install --ignore-src --from-path src/ -y --rosdistro $ROS_DISTRO
 colcon build
