@@ -2,7 +2,7 @@
 #include <chrono>
 
 #include "geometry_msgs/msg/pose_stamped.hpp"
-#include "tf2_ros/transform_broadcaster.h"
+#include "tf2_ros/transform_broadcaster.hpp"
 #include "geometry_msgs/msg/wrench.hpp"
 #include "geometry_msgs/msg/wrench_stamped.hpp"
 #include "sensor_msgs/msg/joint_state.hpp"
@@ -196,6 +196,8 @@ public:
   }
 };
 
+#pragma GCC diagnostic push
+#pragma GCC diagnostic ignored "-Wattributes"
 HDCallbackCode HDCALLBACK omni_state_callback(void *pUserData)
 {
   auto logger = rclcpp::get_logger("omni_state_cb");
@@ -266,6 +268,7 @@ HDCallbackCode HDCALLBACK omni_state_callback(void *pUserData)
     omni_state->thetas[i] = t[i];
   return HD_CALLBACK_CONTINUE;
 }
+#pragma GCC diagnostic pop
 
 // *******************************************************************************
 //  Automatic Calibration of Phantom Device - No character inputs
@@ -312,11 +315,14 @@ void *ros_publish(std::shared_ptr<PhantomROS> omni_ros)
   omni_ros->declare_parameter("publish_rate",rclcpp::PARAMETER_INTEGER);
   omni_ros->get_parameter_or<int>("publish_rate", publish_rate, 100);
   rclcpp::Rate loop_rate(publish_rate);
+
+  rclcpp::executors::SingleThreadedExecutor executor;
+  executor.add_node(omni_ros);
  
   while (rclcpp::ok()) 
   {
     omni_ros->publish_omni_state();
-    rclcpp::spin_some(omni_ros);
+    executor.spin_some();
     loop_rate.sleep();
   }
   return NULL;

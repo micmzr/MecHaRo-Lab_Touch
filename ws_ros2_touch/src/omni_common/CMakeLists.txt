@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.5)
+cmake_minimum_required(VERSION 3.20)
 project(omni_common)
 
 if(WIN32)
@@ -7,7 +7,7 @@ endif()
 
 # Default to C++14
 if(NOT CMAKE_CXX_STANDARD)
-  set(CMAKE_CXX_STANDARD 14)
+  set(CMAKE_CXX_STANDARD 20)
 endif()
 
 if(CMAKE_COMPILER_IS_GNUCXX OR CMAKE_CXX_COMPILER_ID MATCHES "Clang")
@@ -29,25 +29,24 @@ find_package(tf2_ros REQUIRED)
 find_package(tf2_msgs REQUIRED)
 
 set(dependencies
-  "geometry_msgs"
-  "omni_description"
-  "omni_msgs"
-  "rclcpp"
-  "sensor_msgs"
-  "std_msgs"
-  "tf2"
-  "tf2_ros"
-  "tf2_msgs"
+  geometry_msgs::geometry_msgs
+  omni_msgs::omni_msgs
+  rclcpp::rclcpp
+  sensor_msgs::sensor_msgs
+  std_msgs::std_msgs
+  tf2::tf2
+  tf2_ros::tf2_ros
+  tf2_msgs::tf2_msgs
 )
 
 if(WIN32)
-  set(OPENHAPTICS_INCLUDE_DIRS "C:\\OpenHaptics\\Developer\\3.5.0\\include\\" "C:\\OpenHaptics\\Developer\\3.5.0\\utilities\\include\\")
+  set(OPENHAPTICS_INCLUDE_DIRS "$ENV{OH_SDK_BASE}\\include\\" "$ENV{OH_SDK_BASE}\\utilities\\include\\")
 
   add_library(HD STATIC IMPORTED)
-  set_target_properties(HD PROPERTIES IMPORTED_LOCATION "C:\\OpenHaptics\\Developer\\3.5.0\\lib\\x64\\Release\\hd.lib")
+  set_target_properties(HD PROPERTIES IMPORTED_LOCATION "$ENV{OH_SDK_BASE}\\lib\\x64\\Release\\hd.lib")
 
   add_library(HDU STATIC IMPORTED)
-  set_target_properties(HDU PROPERTIES IMPORTED_LOCATION "C:\\OpenHaptics\\Developer\\3.5.0\\utilities\\lib\\x64\\Release\\hdu.lib")
+  set_target_properties(HDU PROPERTIES IMPORTED_LOCATION "$ENV{OH_SDK_BASE}\\utilities\\lib\\x64\\Release\\hdu.lib")
 endif()
 
 
@@ -57,12 +56,10 @@ include_directories(
 )
 
 add_executable(omni src/omni.cpp)
-ament_target_dependencies(omni ${dependencies})
-target_link_libraries(omni HD HDU ${rclcpp_LIBRARIES})
+target_link_libraries(omni PUBLIC HD HDU ${dependencies})
 
 add_executable(omni_state src/omni_state.cpp)
-ament_target_dependencies(omni_state ${dependencies})
-target_link_libraries(omni_state HD HDU ${rclcpp_LIBRARIES})
+target_link_libraries(omni_state PUBLIC HD HDU ${dependencies})
 
 install(TARGETS omni omni_state
   DESTINATION lib/${PROJECT_NAME}
