@@ -30,7 +30,7 @@ https://support.3dsystems.com/s/article/OpenHaptics-for-Linux-Developer-Edition-
 
 ``` bash
 git clone -b lyrical https://github.com/micmzr/MecHaRo-Lab_Touch.git
-cd MecHaRo-Lab_Touch\ws_ros2_touch
+cd MecHaRo-Lab_Touch/ws_ros2_touch
 rosdep install --ignore-src --from-path src/ -y --rosdistro $ROS_DISTRO
 colcon build
 source install/setup.bash
